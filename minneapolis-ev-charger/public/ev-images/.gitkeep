@@ -1,0 +1,5 @@
+# Before & After Images
+
+This directory is populated by the site factory pipeline with site-specific before-and-after images.
+
+Each image is a single composite showing both before and after states.
