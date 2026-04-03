@@ -15,19 +15,19 @@ function renderBody(text: string) {
 }
 
 export default function Section({ heading, body, bgColor = "white" }: SectionProps) {
-  const bg = bgColor === "gray" ? "bg-gray-50" : "bg-white";
+  const bg = bgColor === "gray" ? "section-tint-bg" : "bg-white";
 
   return (
     <section aria-labelledby={`section-${heading.toLowerCase().replace(/\s+/g, "-")}`} className={`py-16 ${bg}`}>
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto w-full max-w-[96rem] px-5 sm:px-7 lg:px-10">
         <h2
           id={`section-${heading.toLowerCase().replace(/\s+/g, "-")}`}
-          className="text-3xl font-bold text-gray-900 mb-6"
+          className="text-3xl font-semibold tracking-tight text-slate-900 mb-6"
         >
           {heading}
         </h2>
         <div
-          className="prose prose-lg max-w-none text-gray-700"
+          className="prose prose-lg max-w-none text-slate-700"
           dangerouslySetInnerHTML={renderBody(body)}
         />
       </div>

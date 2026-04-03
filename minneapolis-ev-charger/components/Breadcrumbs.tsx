@@ -11,8 +11,8 @@ interface BreadcrumbsProps {
 
 export default function Breadcrumbs({ items }: BreadcrumbsProps) {
   return (
-    <nav aria-label="Breadcrumb" className="bg-gray-100 py-3">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <nav aria-label="Breadcrumb" className="bg-transparent py-3">
+      <div className="mx-auto w-full max-w-[96rem] px-5 sm:px-7 lg:px-10">
         <ol className="flex items-center gap-2 text-sm text-gray-600">
           {items.map((item, idx) => (
             <li key={item.href} className="flex items-center gap-2">

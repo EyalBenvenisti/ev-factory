@@ -12,40 +12,30 @@ export default function CalloutCTA({ headline, body, phone, ctaLabel }: CalloutC
   const label = ctaLabel || siteConfig.ctaLabel || "Request a Free Estimate";
 
   return (
-    <section
-      aria-label="Call to action"
-      className="bg-primary-900 text-white py-16"
-    >
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <h2 className="text-3xl md:text-4xl font-bold mb-4">{headline}</h2>
-        <p className="text-xl text-primary-200 mb-8">{body}</p>
-        <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <Link
-            href="/contact"
-            className="inline-flex items-center justify-center px-8 py-4 bg-cta text-cta-text font-bold rounded-lg hover:bg-cta-hover transition-colors text-lg shadow-lg"
-          >
-            {label}
-          </Link>
-          <a
-            href={`tel:${phone.replace(/[^\d+]/g, "")}`}
-            className="inline-flex items-center justify-center px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-white/10 transition-colors text-lg"
-          >
-            <svg
-              className="w-5 h-5 mr-2"
-              fill="none"
-              viewBox="0 0 24 24"
-              strokeWidth={2}
-              stroke="currentColor"
-              aria-hidden="true"
+    <section aria-label="Call to action" className="border-y border-slate-200 bg-slate-50 py-16 sm:py-20">
+      <div className="mx-auto w-full max-w-[96rem] px-5 sm:px-7 lg:px-10">
+        <div className="lg:flex lg:items-center lg:justify-between">
+          <div className="max-w-2xl space-y-3">
+            <h2 className="text-3xl font-semibold tracking-tight text-slate-900">{headline}</h2>
+            <p className="text-base leading-7 text-slate-600">{body}</p>
+          </div>
+          <div className="mt-6 flex flex-col gap-3 sm:flex-row lg:mt-0 lg:shrink-0">
+            <Link
+              href="/contact"
+              className="btn-primary"
             >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"
-              />
-            </svg>
-            Call {phone}
-          </a>
+              {label}
+            </Link>
+            <a
+              href={`tel:${phone.replace(/[^\d+]/g, "")}`}
+              className="btn-ghost gap-2"
+            >
+              <svg viewBox="0 0 20 20" fill="currentColor" className="h-5 w-5 shrink-0 text-emerald-600" aria-hidden="true">
+                <path fillRule="evenodd" d="M2 3.5A1.5 1.5 0 013.5 2h1.148a1.5 1.5 0 011.465 1.175l.716 3.223a1.5 1.5 0 01-1.052 1.767l-.933.267c-.41.117-.643.555-.48.95a11.542 11.542 0 006.254 6.254c.395.163.833-.07.95-.48l.267-.933a1.5 1.5 0 011.767-1.052l3.223.716A1.5 1.5 0 0118 15.352V16.5a1.5 1.5 0 01-1.5 1.5H15c-1.149 0-2.263-.15-3.326-.43A13.022 13.022 0 012.43 8.326 13.019 13.019 0 012 5V3.5z" clipRule="evenodd" />
+              </svg>
+              {phone}
+            </a>
+          </div>
         </div>
       </div>
     </section>

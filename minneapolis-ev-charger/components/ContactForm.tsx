@@ -170,7 +170,7 @@ export default function ContactForm({ services }: ContactFormProps) {
       <button
         type="submit"
         disabled={status === "sending"}
-        className="w-full px-8 py-4 bg-cta text-cta-text font-bold rounded-lg hover:bg-cta-hover transition-colors disabled:opacity-50 disabled:cursor-not-allowed text-lg"
+        className="btn-primary w-full py-4 text-lg disabled:opacity-50 disabled:cursor-not-allowed"
       >
         {status === "sending" ? "Sending..." : "Send Message"}
       </button>

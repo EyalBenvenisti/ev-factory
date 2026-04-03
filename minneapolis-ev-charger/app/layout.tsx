@@ -22,7 +22,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={inter.variable}>
-      <body className="font-sans antialiased min-h-screen flex flex-col pb-16 lg:pb-0">
+      <body className="font-sans antialiased min-h-screen flex flex-col pb-16 lg:pb-0 bg-white text-slate-900">
         {/* Skip link for ADA compliance */}
         <a href="#main-content" className="skip-link">
           Skip to main content

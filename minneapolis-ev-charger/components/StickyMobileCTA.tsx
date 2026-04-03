@@ -23,7 +23,7 @@ export default function StickyMobileCTA({ phone }: StickyMobileCTAProps) {
         <div className="p-3">
           <a
             href={`tel:${phone.replace(/[^\d+]/g, "")}`}
-            className="w-full bg-emerald-600 text-white px-4 py-3 rounded-lg font-bold text-center hover:bg-emerald-700 transition flex items-center justify-center gap-2"
+            className="btn-primary w-full gap-2"
             aria-label={`Call ${phone}`}
           >
             <svg
