@@ -1,0 +1,138 @@
+{
+  "site_slug": "st-louis-park-ev-charger",
+  "vertical": "ev-charger-installation",
+  "domain": "StLouisParkEVCharger.com",
+  "business": {
+    "name": "St. Louis Park EV Charger Installation",
+    "phone": "(952) 400-9988",
+    "email": "info@stlouisparkevcharger.com",
+    "address": {
+      "street": "5775 Wayzata Blvd, Suite 700",
+      "city": "St. Louis Park",
+      "state": "MN",
+      "zip": "55416",
+      "county": "Hennepin County"
+    },
+    "geo": {
+      "lat": 44.9484,
+      "lng": -93.3477
+    },
+    "hours": {
+      "regular": "Mon-Fri: 7:00am-6:00pm, Sat: 8:00am-3:00pm",
+      "emergency": "Same-Day Quotes Available"
+    },
+    "founded_year": 2021,
+    "license_number": "MN-EA-14133",
+    "social": {
+      "facebook": "",
+      "instagram": "",
+      "google_business": ""
+    }
+  },
+  "services": {
+    "use_vertical_defaults": true,
+    "extra_services": [
+      "hyundai-kia-ev-charger-installation",
+      "tesla-powerwall-solar-integration"
+    ],
+    "featured_service": "multifamily-ev-charging"
+  },
+  "service_area": {
+    "primary_city": "St. Louis Park",
+    "surrounding_areas": [
+      "Minneapolis",
+      "Edina",
+      "Minnetonka",
+      "Hopkins",
+      "Golden Valley",
+      "Plymouth",
+      "Robbinsdale"
+    ],
+    "region_name": "Inner West Metro",
+    "local_details": "St. Louis Park is a dense inner-ring suburb with a rapidly urbanizing housing market, including a large number of apartment complexes, condos, and multifamily buildings along Hwy 100 and the SWLRT corridor. This makes multifamily and HOA EV charging a major specialty for our team. Xcel Energy serves the area. The city has sustainability goals that support EV adoption."
+  },
+  "team": [
+    {
+      "name": "Sam Kowalski",
+      "role": "Owner / EVITP Certified Electrician",
+      "bio": "St. Louis Park resident and Chevy Bolt EUV owner. Specializes in multifamily and condo EV charging solutions. Worked with 15+ St. Louis Park HOAs and property managers.",
+      "certifications": [
+        "EVITP Certified Electrician",
+        "Minnesota Master Electrician License",
+        "Qmerit Network Partner",
+        "ChargePoint Certified Installer"
+      ]
+    },
+    {
+      "name": "Tess Murphy",
+      "role": "Multifamily Projects Lead",
+      "bio": "Expert in HOA coordination, shared panel load management, and billing setup for multifamily EV charging in the St. Louis Park metro area.",
+      "certifications": [
+        "EVITP Certified",
+        "Xcel Energy Qualified Contractor"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Mike O.",
+      "location": "St. Louis Park, MN",
+      "rating": 5,
+      "text": "Sam navigated our condo association's approval process, designed the load sharing system, and got three ChargePoint units installed in the underground garage. HOA board was impressed.",
+      "service": "multifamily-ev-charging",
+      "source": "Google"
+    },
+    {
+      "name": "Priya K.",
+      "location": "St. Louis Park, MN",
+      "rating": 5,
+      "text": "Single-family home off Minnetonka Blvd. Sam installed a Wallbox Pulsar Plus in under 3 hours. Permit pulled, inspection same week, Xcel rebate filed. Zero hassle.",
+      "service": "home-ev-charger-installation",
+      "source": "Google"
+    },
+    {
+      "name": "Alex H.",
+      "location": "St. Louis Park, MN",
+      "rating": 5,
+      "text": "Our building manager had zero experience with EV chargers. Sam walked management through every step and set up a simple billing system for residents. Problem solved.",
+      "service": "multifamily-ev-charging",
+      "source": "Nextdoor"
+    }
+  ],
+  "faqs_seed": [
+    {
+      "question": "Can I get an EV charger installed in my St. Louis Park condo?",
+      "answer_guidance": "Yes. We specialize in condo and multifamily EV charging. We handle HOA coordination, load management for shared panels, and cost allocation setup. Many SLP HOAs have approved our installations."
+    },
+    {
+      "question": "How does billing work for shared EV charging in St. Louis Park apartments?",
+      "answer_guidance": "We install smart chargers with per-session billing. Residents pay only for energy they use. ChargePoint and EV Connect platforms make this seamless for property managers."
+    }
+  ],
+  "images": {
+    "before_after_dir": "shared",
+    "image_count": 48,
+    "naming_pattern": "ev-install-{nn}.jpg"
+  },
+  "seo": {
+    "site_url": "https://stlouisparkevcharger.com",
+    "default_keywords": [
+      "EV charger installation St. Louis Park MN",
+      "multifamily EV charging St. Louis Park",
+      "condo EV charger HOA"
+    ],
+    "og_image": "/og-image.png"
+  },
+  "deployment": {
+    "vercel_project_name": "st-louis-park-ev-charger",
+    "custom_domain": "stlouisparkevcharger.com",
+    "github_repo": "EyalBenvenisti/st-louis-park-ev-charger",
+    "slug": "st-louis-park-ev-charger"
+  },
+  "variation_seed": 110,
+  "extra_services": [
+    "hyundai-kia-ev-charger-installation",
+    "tesla-powerwall-solar-integration",
+    "multifamily-and-hoa-ev-charging"
+  ]
+}

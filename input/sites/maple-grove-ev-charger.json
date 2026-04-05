@@ -1,0 +1,138 @@
+{
+  "site_slug": "maple-grove-ev-charger",
+  "vertical": "ev-charger-installation",
+  "domain": "MapleGroveEVCharger.com",
+  "business": {
+    "name": "Maple Grove EV Charger Installation",
+    "phone": "(763) 400-5544",
+    "email": "info@maplegroveecharger.com",
+    "address": {
+      "street": "7855 Main St N, Suite 101",
+      "city": "Maple Grove",
+      "state": "MN",
+      "zip": "55369",
+      "county": "Hennepin County"
+    },
+    "geo": {
+      "lat": 45.0725,
+      "lng": -93.4557
+    },
+    "hours": {
+      "regular": "Mon-Fri: 7:00am-6:00pm, Sat: 8:00am-3:00pm",
+      "emergency": "Same-Day Quotes Available"
+    },
+    "founded_year": 2020,
+    "license_number": "MN-EA-14010",
+    "social": {
+      "facebook": "",
+      "instagram": "",
+      "google_business": ""
+    }
+  },
+  "services": {
+    "use_vertical_defaults": true,
+    "extra_services": [
+      "rivian-r1t-r1s-charger-installation",
+      "ford-f150-lightning-charger-installation"
+    ],
+    "featured_service": "home-ev-charger-installation"
+  },
+  "service_area": {
+    "primary_city": "Maple Grove",
+    "surrounding_areas": [
+      "Plymouth",
+      "Rogers",
+      "Osseo",
+      "Brooklyn Park",
+      "Champlin",
+      "Dayton",
+      "Corcoran"
+    ],
+    "region_name": "Northwest Hennepin County",
+    "local_details": "Maple Grove is one of the fastest-growing suburbs in Minnesota, with a high density of new construction homes \u2014 most with 200A service and attached garages. This makes Level 2 EV charger installation quick and affordable. Xcel Energy is the utility. Connexus Energy also serves parts of Maple Grove and offers its own EV rebate program."
+  },
+  "team": [
+    {
+      "name": "Brad Nelson",
+      "role": "Owner / EVITP Certified Master Electrician",
+      "bio": "Maple Grove resident and Ford F-150 Lightning owner. Installs more EV chargers in this suburb than anyone else. Serves growing new construction neighborhoods weekly.",
+      "certifications": [
+        "EVITP Certified Electrician",
+        "Minnesota Master Electrician License",
+        "Connexus Energy Qualified Contractor",
+        "Qmerit Network Partner"
+      ]
+    },
+    {
+      "name": "Rachel Berg",
+      "role": "New Construction Coordinator",
+      "bio": "Specializes in pre-wiring and charger installation for new construction homes in Maple Grove and surrounding developments.",
+      "certifications": [
+        "EVITP Certified",
+        "Xcel Energy Qualified Contractor"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Dan W.",
+      "location": "Maple Grove, MN",
+      "rating": 5,
+      "text": "Just moved into a new build. Brad pre-wired the garage during construction and installed the charger on move-in day. We charged our IONIQ 6 the first night. Perfect coordination.",
+      "service": "home-ev-charger-installation",
+      "source": "Google"
+    },
+    {
+      "name": "Amy R.",
+      "location": "Maple Grove, MN",
+      "rating": 5,
+      "text": "Called on a Tuesday, installed on Thursday. Brad was on time, clean, and the permit was already submitted before he arrived. That is what we call organized.",
+      "service": "home-ev-charger-installation",
+      "source": "Google"
+    },
+    {
+      "name": "Kevin S.",
+      "location": "Maple Grove, MN",
+      "rating": 5,
+      "text": "Brad helped us set up two chargers in our new townhome complex. HOA coordination, load sharing, billing setup \u2014 all handled professionally.",
+      "service": "multifamily-ev-charging",
+      "source": "Nextdoor"
+    }
+  ],
+  "faqs_seed": [
+    {
+      "question": "Is EV charger installation easy for new homes in Maple Grove?",
+      "answer_guidance": "Yes. New Maple Grove homes typically have 200A service and attached garages \u2014 ideal for a quick Level 2 install. Most jobs done same week you call."
+    },
+    {
+      "question": "Does Connexus Energy offer EV rebates in Maple Grove?",
+      "answer_guidance": "Yes. Connexus Energy offers rebates for qualifying Level 2 chargers for their service territory customers. We are Connexus-qualified and handle the application."
+    }
+  ],
+  "images": {
+    "before_after_dir": "shared",
+    "image_count": 48,
+    "naming_pattern": "ev-install-{nn}.jpg"
+  },
+  "seo": {
+    "site_url": "https://maplegroveecharger.com",
+    "default_keywords": [
+      "EV charger installation Maple Grove MN",
+      "Connexus Energy EV rebate Maple Grove",
+      "Maple Grove home EV charging"
+    ],
+    "og_image": "/og-image.png"
+  },
+  "deployment": {
+    "vercel_project_name": "maple-grove-ev-charger",
+    "custom_domain": "maplegroveecharger.com",
+    "github_repo": "EyalBenvenisti/maple-grove-ev-charger",
+    "slug": "maple-grove-ev-charger"
+  },
+  "variation_seed": 99,
+  "extra_services": [
+    "rivian-r1t-r1s-charger-installation",
+    "ford-f150-lightning-charger-installation",
+    "garage-and-outdoor-charger-installation"
+  ]
+}

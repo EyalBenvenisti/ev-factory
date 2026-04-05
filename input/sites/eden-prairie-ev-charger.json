@@ -1,0 +1,139 @@
+{
+  "site_slug": "eden-prairie-ev-charger",
+  "vertical": "ev-charger-installation",
+  "domain": "EdenPrairieEVCharger.com",
+  "business": {
+    "name": "Eden Prairie EV Charger Installation",
+    "phone": "(952) 400-3344",
+    "email": "info@edenprairieecharger.com",
+    "address": {
+      "street": "8080 Mitchell Rd, Suite 200",
+      "city": "Eden Prairie",
+      "state": "MN",
+      "zip": "55344",
+      "county": "Hennepin County"
+    },
+    "geo": {
+      "lat": 44.8547,
+      "lng": -93.4708
+    },
+    "hours": {
+      "regular": "Mon-Fri: 7:00am-6:00pm, Sat: 8:00am-3:00pm",
+      "emergency": "Same-Day Quotes Available"
+    },
+    "founded_year": 2020,
+    "license_number": "MN-EA-13025",
+    "social": {
+      "facebook": "",
+      "instagram": "",
+      "google_business": ""
+    }
+  },
+  "services": {
+    "use_vertical_defaults": true,
+    "extra_services": [
+      "bmw-mercedes-luxury-ev-charger",
+      "two-ev-household-dual-charger"
+    ],
+    "featured_service": "home-ev-charger-installation"
+  },
+  "service_area": {
+    "primary_city": "Eden Prairie",
+    "surrounding_areas": [
+      "Minnetonka",
+      "Chaska",
+      "Chanhassen",
+      "Edina",
+      "Bloomington",
+      "Shakopee",
+      "Burnsville"
+    ],
+    "region_name": "Southwest Metro",
+    "local_details": "Eden Prairie is one of Minnesota's wealthiest and most EV-forward suburbs, with a high concentration of Teslas and luxury EVs. Homes typically have attached garages and modern 200A panels \u2014 ideal for straightforward Level 2 installs. Utility provider is Xcel Energy. The city permit office is efficient, with most permits approved in 1-2 business days."
+  },
+  "team": [
+    {
+      "name": "Ryan Olsen",
+      "role": "Owner / EVITP Master Electrician",
+      "bio": "Eden Prairie resident and Tesla Model 3 owner. Has installed chargers in over 300 Eden Prairie homes. Knows every neighborhood and panel brand in the city.",
+      "certifications": [
+        "EVITP Certified Electrician",
+        "Minnesota Master Electrician License",
+        "Tesla Certified Installer",
+        "Qmerit Network Partner",
+        "Wallbox Certified Installer"
+      ]
+    },
+    {
+      "name": "Brittany Sorensen",
+      "role": "Customer Success & Rebate Coordinator",
+      "bio": "Handles permit filing, Xcel Energy rebate applications, and keeps every Eden Prairie project on schedule.",
+      "certifications": [
+        "EVITP Certified",
+        "Xcel Energy Qualified Contractor"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Karen W.",
+      "location": "Eden Prairie, MN",
+      "rating": 5,
+      "text": "Ryan installed a Tesla Wall Connector in our garage the same week we took delivery of our Model Y. The job was clean, permit was pulled, and Xcel rebate was filed for us. Total white-glove experience.",
+      "service": "tesla-wall-connector-installation",
+      "source": "Google"
+    },
+    {
+      "name": "Mike F.",
+      "location": "Eden Prairie, MN",
+      "rating": 5,
+      "text": "We have two EVs and needed two chargers on the same circuit. They set up load sharing so both cars charge without tripping the breaker. Smart setup, great price.",
+      "service": "home-ev-charger-installation",
+      "source": "Google"
+    },
+    {
+      "name": "Tina R.",
+      "location": "Eden Prairie, MN",
+      "rating": 5,
+      "text": "Called three companies. Eden Prairie EV Charger gave the most detailed quote and was the only one who talked about load calculation and permits upfront. No surprises.",
+      "service": "ev-readiness-inspection",
+      "source": "Nextdoor"
+    }
+  ],
+  "faqs_seed": [
+    {
+      "question": "How much does EV charger installation cost in Eden Prairie?",
+      "answer_guidance": "Most Eden Prairie homes have 200A panels so no upgrade is needed. Typical install: $450-$900 for hardware and labor. After Xcel $500 rebate and 30C tax credit, net cost is often $0-$200."
+    },
+    {
+      "question": "Can I get a Tesla Wall Connector installed in Eden Prairie?",
+      "answer_guidance": "Yes. We are Tesla Certified installers. Wall Connector Gen 3 requires a 60A breaker and 48A circuit. We pull the permit and handle Tesla app commissioning."
+    }
+  ],
+  "images": {
+    "before_after_dir": "shared",
+    "image_count": 48,
+    "naming_pattern": "ev-install-{nn}.jpg"
+  },
+  "seo": {
+    "site_url": "https://edenprairieecharger.com",
+    "default_keywords": [
+      "EV charger installation Eden Prairie MN",
+      "Tesla charger install Eden Prairie",
+      "Eden Prairie Level 2 EV charging"
+    ],
+    "og_image": "/og-image.png"
+  },
+  "deployment": {
+    "vercel_project_name": "eden-prairie-ev-charger",
+    "custom_domain": "edenprairieecharger.com",
+    "github_repo": "EyalBenvenisti/eden-prairie-ev-charger",
+    "slug": "eden-prairie-ev-charger"
+  },
+  "variation_seed": 22,
+  "extra_services": [
+    "bmw-mercedes-luxury-ev-charger",
+    "two-ev-household-dual-charger",
+    "garage-and-outdoor-charger-installation"
+  ]
+}

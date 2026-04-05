@@ -1,0 +1,143 @@
+{
+  "site_slug": "minneapolis-ev-charger",
+  "vertical": "ev-charger-installation",
+  "domain": "MinneapolisEVCharger.com",
+  "business": {
+    "name": "Minneapolis EV Charger Installation",
+    "phone": "(612) 400-7890",
+    "email": "info@minneapolisevcharger.com",
+    "address": {
+      "street": "220 S 6th St, Suite 1400",
+      "city": "Minneapolis",
+      "state": "MN",
+      "zip": "55402",
+      "county": "Hennepin County"
+    },
+    "geo": {
+      "lat": 44.9778,
+      "lng": -93.265
+    },
+    "hours": {
+      "regular": "Mon-Fri: 7:00am-6:00pm, Sat: 8:00am-4:00pm",
+      "emergency": "Same-Day Quotes Available"
+    },
+    "founded_year": 2019,
+    "license_number": "MN-EA-12847",
+    "social": {
+      "facebook": "",
+      "instagram": "",
+      "google_business": ""
+    }
+  },
+  "services": {
+    "use_vertical_defaults": true,
+    "extra_services": [
+      "hyundai-kia-ev-charger-installation",
+      "managed-charging-smart-controls"
+    ],
+    "featured_service": "home-ev-charger-installation"
+  },
+  "service_area": {
+    "primary_city": "Minneapolis",
+    "surrounding_areas": [
+      "St. Louis Park",
+      "Richfield",
+      "Edina",
+      "Golden Valley",
+      "Robbinsdale",
+      "Columbia Heights",
+      "Fridley",
+      "Brooklyn Center"
+    ],
+    "region_name": "Minneapolis Metro",
+    "local_details": "Minneapolis is the largest city in Minnesota and home to a rapidly growing EV adoption rate. With Xcel Energy as the primary utility provider, residents can access up to $500 in EV charger rebates. The city's older housing stock often requires panel evaluation before Level 2 installation. We pull permits through the City of Minneapolis Inspections Services Division."
+  },
+  "team": [
+    {
+      "name": "Derek Hanson",
+      "role": "Owner / Master Electrician",
+      "bio": "EVITP-certified master electrician with 18 years of experience. Drives a Tesla Model Y. Has installed over 400 EV chargers across the Minneapolis metro.",
+      "certifications": [
+        "EVITP Certified Electrician",
+        "Minnesota Master Electrician License",
+        "Tesla Certified Installer",
+        "Qmerit Network Partner"
+      ]
+    },
+    {
+      "name": "Alicia Vang",
+      "role": "Project Manager & Rebate Specialist",
+      "bio": "Manages permitting, inspections, and rebate filing for every Minneapolis project. Former Xcel Energy program coordinator.",
+      "certifications": [
+        "EVITP Certified",
+        "Xcel Energy Qualified Contractor"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "James O.",
+      "location": "South Minneapolis, MN",
+      "rating": 5,
+      "text": "Derek and his crew installed a 50A circuit and Chargepoint Home Flex in my detached garage. The permit was pulled, inspection passed, and my Xcel rebate was filed \u2014 all in one week. Couldn't be easier.",
+      "service": "home-ev-charger-installation",
+      "source": "Google"
+    },
+    {
+      "name": "Sarah L.",
+      "location": "Northeast Minneapolis, MN",
+      "rating": 5,
+      "text": "Our panel was at capacity. Minneapolis EV Charger handled the 200A upgrade AND the charger install in the same day. The price was exactly what they quoted.",
+      "service": "panel-upgrade-for-ev-charger",
+      "source": "Google"
+    },
+    {
+      "name": "Marcus T.",
+      "location": "Uptown, Minneapolis, MN",
+      "rating": 5,
+      "text": "We needed 4 commercial chargers for our office building on Nicollet Mall. They designed the load management system and handled the city permit. Employees love it.",
+      "service": "commercial-ev-charging-stations",
+      "source": "Facebook"
+    }
+  ],
+  "faqs_seed": [
+    {
+      "question": "How much does EV charger installation cost in Minneapolis?",
+      "answer_guidance": "Typical range $400-$1,200 for a standard Level 2 install. Panel upgrades add $800-$2,500. After Xcel Energy $500 rebate and federal 30C tax credit, net cost is often under $500."
+    },
+    {
+      "question": "Do I need a permit for an EV charger in Minneapolis?",
+      "answer_guidance": "Yes. Minneapolis requires an electrical permit for any new dedicated circuit. We pull the permit and schedule the inspection \u2014 included in our price."
+    },
+    {
+      "question": "How long does installation take in Minneapolis?",
+      "answer_guidance": "Most residential installs are completed in 2-4 hours. Panel upgrades may require a full day. Permit approval from the City of Minneapolis typically takes 1-3 business days."
+    }
+  ],
+  "images": {
+    "before_after_dir": "shared",
+    "image_count": 48,
+    "naming_pattern": "ev-install-{nn}.jpg"
+  },
+  "seo": {
+    "site_url": "https://minneapolisevcharger.com",
+    "default_keywords": [
+      "EV charger installation Minneapolis MN",
+      "Level 2 charger install Minneapolis",
+      "Minneapolis EV charging"
+    ],
+    "og_image": "/og-image.png"
+  },
+  "deployment": {
+    "vercel_project_name": "minneapolis-ev-charger",
+    "custom_domain": "minneapolisevcharger.com",
+    "github_repo": "EyalBenvenisti/minneapolis-ev-charger",
+    "slug": "minneapolis-ev-charger"
+  },
+  "variation_seed": 11,
+  "extra_services": [
+    "hyundai-kia-ev-charger-installation",
+    "managed-and-smart-charging-controls",
+    "multifamily-and-hoa-ev-charging"
+  ]
+}

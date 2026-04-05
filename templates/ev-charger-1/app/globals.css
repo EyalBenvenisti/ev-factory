@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 15, 23, 42;
+  --background-rgb: 255, 255, 255;
+  /* Semantic CTA colors — overridden per-site by template_assembler.py */
+  --color-cta: #047857;
+  --color-cta-hover: #065f46;
+  --color-cta-light: #10b981;
+  --color-cta-text: #ffffff;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-rgb));
+}
+
+/* Ambient page background — soft radial blue/green/lime to white */
+.page-bg {
+  background: radial-gradient(ellipse 80% 60% at 20% 10%, #eff6ff 0%, #f0fdf4 30%, #f7fee7 60%, #ffffff 100%);
+  background-attachment: fixed;
+}
+
+/* Hero section gradient */
+.hero-bg {
+  background: radial-gradient(ellipse 120% 80% at 60% 40%, #1e40af 0%, #1e3a8a 40%, #172554 100%);
+}
+
+/* Alternating tinted section */
+.section-tint-bg {
+  background: radial-gradient(ellipse 140% 100% at 50% 0%, #eff6ff 0%, #f0fdf4 40%, #ffffff 100%);
+}
+
+/* CTA block gradient */
+.cta-block-bg {
+  background: linear-gradient(135deg, #172554 0%, #1e3a8a 50%, #064e3b 100%);
+}
+
+/* Skip link for ADA compliance */
+.skip-link {
+  @apply absolute -top-10 left-4 z-[100] bg-primary-700 text-white px-4 py-2 rounded-b-md transition-all;
+}
+.skip-link:focus {
+  @apply top-0;
+}
+
+/* Focus visible styles for ADA */
+*:focus-visible {
+  @apply outline-2 outline-offset-2 outline-primary-500;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  /* Hide scrollbar for mobile horizontal sliders */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer components {
+  /* 3D gradient primary CTA button — color driven by CSS vars */
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-lg px-6 py-3.5
+           text-base font-semibold text-white transition-all duration-150
+           active:translate-y-px focus-visible:outline-none
+           focus-visible:ring-2 focus-visible:ring-offset-1;
+    background: linear-gradient(
+      180deg,
+      var(--color-cta-light) 0%,
+      var(--color-cta) 45%,
+      var(--color-cta-hover) 100%
+    );
+    box-shadow:
+      0 2px 0 0 var(--color-cta-hover),
+      0 4px 14px -2px color-mix(in srgb, var(--color-cta) 40%, transparent);
+  }
+  .btn-primary:hover {
+    background: linear-gradient(
+      180deg,
+      var(--color-cta) 0%,
+      var(--color-cta-hover) 100%
+    );
+    box-shadow:
+      0 1px 0 0 var(--color-cta-hover),
+      0 2px 8px -2px color-mix(in srgb, var(--color-cta) 30%, transparent);
+  }
+  .btn-primary:active {
+    box-shadow: 0 0 0 0 var(--color-cta-hover);
+  }
+
+  /* Ghost / secondary button */
+  .btn-ghost {
+    @apply inline-flex items-center justify-center rounded-lg px-6 py-3.5
+           border border-slate-300 bg-white text-base font-semibold text-slate-700
+           shadow-sm transition-all duration-150
+           hover:bg-slate-50 hover:shadow-md
+           active:translate-y-px active:shadow-sm
+           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-400/60;
+  }
+}

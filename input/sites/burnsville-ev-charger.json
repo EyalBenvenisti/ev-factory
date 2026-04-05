@@ -1,0 +1,138 @@
+{
+  "site_slug": "burnsville-ev-charger",
+  "vertical": "ev-charger-installation",
+  "domain": "BurnsvilleEVCharger.com",
+  "business": {
+    "name": "Burnsville EV Charger Installation",
+    "phone": "(952) 400-2244",
+    "email": "info@burnsvilleevcharger.com",
+    "address": {
+      "street": "12000 Nicollet Ave S, Suite 300",
+      "city": "Burnsville",
+      "state": "MN",
+      "zip": "55337",
+      "county": "Dakota County"
+    },
+    "geo": {
+      "lat": 44.7677,
+      "lng": -93.2777
+    },
+    "hours": {
+      "regular": "Mon-Fri: 7:00am-6:00pm, Sat: 8:00am-3:00pm",
+      "emergency": "Same-Day Quotes Available"
+    },
+    "founded_year": 2020,
+    "license_number": "MN-EA-13888",
+    "social": {
+      "facebook": "",
+      "instagram": "",
+      "google_business": ""
+    }
+  },
+  "services": {
+    "use_vertical_defaults": true,
+    "extra_services": [
+      "ford-f150-lightning-charger-installation",
+      "dc-fast-charger-installation"
+    ],
+    "featured_service": "home-ev-charger-installation"
+  },
+  "service_area": {
+    "primary_city": "Burnsville",
+    "surrounding_areas": [
+      "Apple Valley",
+      "Savage",
+      "Bloomington",
+      "Eagan",
+      "Lakeville",
+      "Prior Lake",
+      "Rosemount"
+    ],
+    "region_name": "South Dakota County",
+    "local_details": "Burnsville sits at the crossroads of Dakota County and serves a large mix of residential and commercial properties. Dakota Electric Association (DEA) serves many Burnsville neighborhoods \u2014 and DEA offers its own EV charger rebates on top of federal incentives. We are DEA-qualified contractors. The Burnsville permit center is accessible and efficient."
+  },
+  "team": [
+    {
+      "name": "Eric Hanson",
+      "role": "Owner / EVITP Certified Electrician",
+      "bio": "Burnsville native and Kia EV6 owner. Knows Dakota Electric's rebate programs inside and out. Has installed EV chargers from Burnsville to Lakeville.",
+      "certifications": [
+        "EVITP Certified Electrician",
+        "Minnesota Master Electrician License",
+        "Dakota Electric Qualified Contractor",
+        "Qmerit Network Partner"
+      ]
+    },
+    {
+      "name": "Amy Schultz",
+      "role": "Rebate & Permit Specialist",
+      "bio": "Expert in Dakota Electric Association and Xcel Energy rebate programs. Maximizes incentives for every Burnsville customer.",
+      "certifications": [
+        "EVITP Certified",
+        "Dakota Electric Qualified Contractor"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Bob L.",
+      "location": "Burnsville, MN",
+      "rating": 5,
+      "text": "Eric was the only contractor who knew about the Dakota Electric rebate on top of the federal credit. That knowledge saved us an extra $250. Charger works perfectly.",
+      "service": "rebate-and-utility-program-assistance",
+      "source": "Google"
+    },
+    {
+      "name": "Michelle T.",
+      "location": "Burnsville, MN",
+      "rating": 5,
+      "text": "Two-car household, two EVs. Eric set up load sharing so both cars can charge at the same time without upgrading the panel. Smart and affordable.",
+      "service": "home-ev-charger-installation",
+      "source": "Google"
+    },
+    {
+      "name": "Jason P.",
+      "location": "Apple Valley, MN",
+      "rating": 5,
+      "text": "Had a specific question about our 150A panel \u2014 Eric answered honestly. Upgrade not needed. Simple install, done in 2.5 hours, permit included.",
+      "service": "ev-readiness-inspection",
+      "source": "Nextdoor"
+    }
+  ],
+  "faqs_seed": [
+    {
+      "question": "Does Dakota Electric Association offer EV charger rebates in Burnsville?",
+      "answer_guidance": "Yes. Dakota Electric Association offers rebates for qualifying Level 2 chargers, in addition to the Xcel/federal programs. We are DEA-qualified and handle all paperwork."
+    },
+    {
+      "question": "How much does EV charger installation cost in Burnsville?",
+      "answer_guidance": "Typical range $400-$1,100. After Dakota Electric + federal 30C credit, net cost is often $0-$300 for most Burnsville homeowners."
+    }
+  ],
+  "images": {
+    "before_after_dir": "shared",
+    "image_count": 48,
+    "naming_pattern": "ev-install-{nn}.jpg"
+  },
+  "seo": {
+    "site_url": "https://burnsvilleevcharger.com",
+    "default_keywords": [
+      "EV charger installation Burnsville MN",
+      "Dakota Electric EV rebate Burnsville",
+      "Burnsville Level 2 EV charger"
+    ],
+    "og_image": "/og-image.png"
+  },
+  "deployment": {
+    "vercel_project_name": "burnsville-ev-charger",
+    "custom_domain": "burnsvilleevcharger.com",
+    "github_repo": "EyalBenvenisti/burnsville-ev-charger",
+    "slug": "burnsville-ev-charger"
+  },
+  "variation_seed": 88,
+  "extra_services": [
+    "ford-f150-lightning-charger-installation",
+    "dc-fast-charger-installation",
+    "fleet-and-depot-ev-charging"
+  ]
+}

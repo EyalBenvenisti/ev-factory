@@ -1,0 +1,460 @@
+{
+  "vertical_slug": "ev-charger-installation",
+  "vertical_name": "EV Charger Installation",
+  "services": [
+    {
+      "slug": "home-ev-charger-installation",
+      "name": "Home EV Charger Installation",
+      "short_description": "Level 2 home EV charger installation with panel evaluation and permit pull.",
+      "content_guidelines": "Cover: Level 1 vs Level 2, amperage options (32A/40A/50A), panel capacity check, permit process, typical timeline, cost range. Mention EVITP certification.",
+      "keywords": [
+        "home EV charger installation",
+        "Level 2 charger install",
+        "residential EV charging"
+      ]
+    },
+    {
+      "slug": "tesla-wall-connector-installation",
+      "name": "Tesla Wall Connector Installation",
+      "short_description": "Factory-authorized Tesla Wall Connector installation by certified installers.",
+      "content_guidelines": "Cover: Gen 3 Wall Connector specs, 48A circuit, Tesla app integration, load management for multi-vehicle homes, permit and inspection.",
+      "keywords": [
+        "Tesla Wall Connector installation",
+        "Tesla charger install",
+        "Tesla home charging"
+      ]
+    },
+    {
+      "slug": "panel-upgrade-for-ev-charger",
+      "name": "Panel Upgrade for EV Charger",
+      "short_description": "Electrical panel upgrades to support 40A\u2013100A EV charger circuits.",
+      "content_guidelines": "Cover: when a panel upgrade is required, 100A vs 200A service, cost, timeline, permit process. Explain load calculation.",
+      "keywords": [
+        "panel upgrade for EV charger",
+        "electrical panel upgrade",
+        "200 amp service upgrade"
+      ]
+    },
+    {
+      "slug": "ev-charger-permit-and-inspection",
+      "name": "EV Charger Permit & Inspection",
+      "short_description": "Full permit pulling, city inspection coordination, and certificate of completion.",
+      "content_guidelines": "Cover: why permits matter, city inspection process in Minneapolis metro, NEC code compliance, utility rebate documentation.",
+      "keywords": [
+        "EV charger permit",
+        "EV charger inspection",
+        "NEC EV code compliance"
+      ]
+    },
+    {
+      "slug": "ev-charger-repair-service",
+      "name": "EV Charger Repair & Service",
+      "short_description": "Diagnosis and repair of Level 1, Level 2, and DC fast chargers.",
+      "content_guidelines": "Cover: common failure modes, firmware updates, GFCI trips, connector issues, warranty repairs, maintenance plans.",
+      "keywords": [
+        "EV charger repair",
+        "charger not working",
+        "EV charger service"
+      ]
+    },
+    {
+      "slug": "ev-readiness-inspection",
+      "name": "EV Readiness Inspection",
+      "short_description": "Pre-purchase electrical inspection to confirm your home or site is EV-ready.",
+      "content_guidelines": "Cover: panel capacity review, wiring assessment, written report with options and cost estimates. Great for new EV buyers.",
+      "keywords": [
+        "EV readiness inspection",
+        "EV panel inspection",
+        "is my home EV ready"
+      ]
+    },
+    {
+      "slug": "rebate-and-utility-program-assistance",
+      "name": "Rebate & Utility Program Assistance",
+      "short_description": "We handle Xcel Energy, Dakota Electric, and state rebate paperwork for you.",
+      "content_guidelines": "Cover: Xcel Energy EV rebate, MN state tax credit, Dakota Electric / Connexus rebates, federal 30C tax credit. We file on your behalf.",
+      "keywords": [
+        "EV charger rebate Minnesota",
+        "Xcel Energy EV rebate",
+        "federal EV tax credit"
+      ]
+    }
+  ],
+  "extra_service_pool": [
+    {
+      "slug": "commercial-ev-charging-stations",
+      "name": "Commercial EV Charging Stations",
+      "short_description": "Multi-port commercial EV charging for offices, retail, and fleets.",
+      "content_guidelines": "Cover: Level 2 vs DC Fast Charge for commercial, load management, billing/RFID systems, ADA compliance, utility coordination, ROI for property owners.",
+      "keywords": [
+        "commercial EV charging",
+        "workplace EV chargers",
+        "business EV charging station"
+      ]
+    },
+    {
+      "slug": "garage-and-outdoor-charger-installation",
+      "name": "Garage & Outdoor Charger Installation",
+      "short_description": "Weatherproof EV charger installation for garages, driveways, and outdoor pads.",
+      "content_guidelines": "Cover: NEMA outdoor enclosures, cold-weather rated chargers for Minnesota winters, conduit routing, frost-depth trenching, GFCI requirements.",
+      "keywords": [
+        "outdoor EV charger install",
+        "garage EV charger",
+        "weatherproof EV charger"
+      ]
+    },
+    {
+      "slug": "multifamily-and-hoa-ev-charging",
+      "name": "Multifamily & HOA EV Charging",
+      "short_description": "EV charging solutions for apartments, condos, and HOA communities.",
+      "content_guidelines": "Cover: load management across shared panels, cost allocation, HOA coordination, permit in common areas, utility program eligibility.",
+      "keywords": [
+        "multifamily EV charging",
+        "HOA EV charger",
+        "condo EV charging installation"
+      ]
+    },
+    {
+      "slug": "fleet-and-depot-ev-charging",
+      "name": "Fleet & Depot EV Charging",
+      "short_description": "High-capacity fleet charging for commercial vehicles, vans, and trucks.",
+      "content_guidelines": "Cover: depot design, managed charging software, utility rate optimization, trenching and conduit for large sites, rebate programs.",
+      "keywords": [
+        "fleet EV charging",
+        "depot charging",
+        "commercial fleet EV install"
+      ]
+    },
+    {
+      "slug": "tesla-powerwall-solar-integration",
+      "name": "Tesla Powerwall & Solar EV Integration",
+      "short_description": "Combine solar, Powerwall, and EV charging for energy-independent homes.",
+      "content_guidelines": "Cover: solar charging at home, Powerwall backup, time-of-use charging, ROI analysis.",
+      "keywords": [
+        "solar EV charging",
+        "Powerwall EV integration",
+        "home energy storage"
+      ],
+      "tier": "scenario",
+      "buyer_segment": "homeowners interested in solar + EV ecosystem",
+      "scenario_angle": "Your EV charger can run on sunshine \u2014 here's how to connect solar, storage, and charging into one smart system."
+    },
+    {
+      "slug": "managed-and-smart-charging-controls",
+      "name": "Managed & Smart Charging Controls",
+      "short_description": "Wi-Fi connected charger setup with app control, scheduling, and energy tracking.",
+      "content_guidelines": "Cover: ChargePoint, Emporia, Wallbox app features, off-peak scheduling, usage reports, fleet management software.",
+      "keywords": [
+        "smart EV charger",
+        "managed charging",
+        "EV charging app"
+      ],
+      "tier": "scenario",
+      "buyer_segment": "tech-forward homeowners and fleet managers",
+      "scenario_angle": "Charge smarter, not just faster \u2014 see how smart controls can cut your charging costs by 40%."
+    },
+    {
+      "slug": "dc-fast-charger-installation",
+      "name": "DC Fast Charger (DCFC) Installation",
+      "short_description": "Level 3 DC fast charger installation for high-traffic commercial sites.",
+      "content_guidelines": "Cover: 50kW\u2013150kW DCFC specs, utility demand charge impact, permitting, ideal use cases (dealerships, hotels, retail).",
+      "keywords": [
+        "DC fast charger install",
+        "Level 3 EV charger",
+        "DCFC installation"
+      ],
+      "tier": "scenario",
+      "buyer_segment": "commercial property owners and fleet operators",
+      "scenario_angle": "Give customers a reason to stay 20 minutes longer \u2014 DCFC turns your parking lot into a revenue-generating amenity."
+    },
+    {
+      "slug": "rv-and-high-power-outlet-installation",
+      "name": "RV & High-Power Outlet Installation",
+      "short_description": "NEMA 14-50 and TT-30 outlet installation for RVs and EV travel charging.",
+      "content_guidelines": "Cover: NEMA 14-50 for EV Level 2, TT-30 for RV campgrounds, outdoor weatherproofing, rural property trenching.",
+      "keywords": [
+        "NEMA 14-50 installation",
+        "RV outlet install",
+        "EV travel charger"
+      ],
+      "tier": "scenario",
+      "buyer_segment": "rural homeowners, RV owners, and campground operators",
+      "scenario_angle": "One outlet that handles your EV tonight and your RV this weekend \u2014 here's how to get the most versatile outlet in your garage."
+    },
+    {
+      "slug": "ford-f150-lightning-charger-installation",
+      "name": "Ford F-150 Lightning Charger Installation",
+      "short_description": "80A high-capacity home charging setup purpose-built for the F-150 Lightning's large battery.",
+      "content_guidelines": "Cover: F-150 Lightning 131 kWh battery, why 80A circuit is recommended, Ford Charge Station Pro specs, Intelligent Backup Power / home integration, panel load calculation for high-amperage truck charging, permit process.",
+      "keywords": [
+        "Ford F-150 Lightning charger installation",
+        "F-150 Lightning home charging",
+        "80 amp EV charger"
+      ],
+      "tier": "scenario",
+      "buyer_segment": "F-150 Lightning owners who need maximum charge rate at home",
+      "scenario_angle": "The Lightning's massive battery demands more than a standard 48A circuit \u2014 here's how to set up 80A home charging and never worry about range."
+    },
+    {
+      "slug": "rivian-r1t-r1s-charger-installation",
+      "name": "Rivian R1T & R1S Charger Installation",
+      "short_description": "High-amperage home charging installation optimized for Rivian R1T and R1S adventure vehicles.",
+      "content_guidelines": "Cover: Rivian's dual-charging bundle (NACS + J1772), 11.5 kW onboard charger, 48A vs 60A circuit options, Rivian Wall Charger vs third-party Level 2, garage install for large trucks, cold-weather charging in Minnesota winters.",
+      "keywords": [
+        "Rivian R1T charger installation",
+        "Rivian R1S home charging",
+        "Rivian Wall Charger install"
+      ],
+      "tier": "scenario",
+      "buyer_segment": "Rivian owners in Minnesota suburbs with attached garages",
+      "scenario_angle": "Your Rivian goes everywhere \u2014 make sure it's fully charged every morning with a proper 48A home setup."
+    },
+    {
+      "slug": "chevy-equinox-ev-blazer-ev-charger",
+      "name": "Chevy Equinox EV & Blazer EV Charger Installation",
+      "short_description": "Affordable Level 2 home charging setup for Chevy Equinox EV and Blazer EV owners.",
+      "content_guidelines": "Cover: Equinox EV 11.5 kW onboard charger, Blazer EV 11.5 kW AC charging, 48A circuit recommendation, GM-compatible NACS adapter timeline, ChargePoint or Emporia charger pairing, cost-effective install for budget-conscious EV buyers.",
+      "keywords": [
+        "Chevy Equinox EV charger installation",
+        "Blazer EV home charging",
+        "GM EV charger install"
+      ],
+      "tier": "scenario",
+      "buyer_segment": "GM EV owners looking for reliable affordable home charging",
+      "scenario_angle": "GM's most popular EVs deserve a proper home charger \u2014 here's the straightforward setup that maximizes your Equinox EV or Blazer EV overnight charge."
+    },
+    {
+      "slug": "hyundai-kia-ev-charger-installation",
+      "name": "Hyundai & Kia EV Charger Installation",
+      "short_description": "Level 2 home charging for Hyundai Ioniq 5, Ioniq 6, Kia EV6, and EV9 owners.",
+      "content_guidelines": "Cover: Hyundai/Kia E-GMP platform 10.9 kW onboard charger, J1772 to NACS adapter availability, 48A circuit recommendation, Vehicle-to-Load (V2L) and Vehicle-to-Home (V2H) capability, Wallbox or ChargePoint pairing, Minnesota cold-weather preconditioning.",
+      "keywords": [
+        "Hyundai Ioniq 5 charger installation",
+        "Kia EV6 home charging",
+        "Hyundai Kia EV charger"
+      ],
+      "tier": "scenario",
+      "buyer_segment": "Hyundai and Kia EV owners wanting home Level 2 charging",
+      "scenario_angle": "The Ioniq 5 and EV6 are two of Minnesota's fastest-growing EVs \u2014 get the home charger setup that matches their ultra-fast charging capability."
+    },
+    {
+      "slug": "bmw-mercedes-luxury-ev-charger",
+      "name": "BMW & Mercedes EV Charger Installation",
+      "short_description": "Premium home EV charging installation for BMW iX, i4, i5 and Mercedes EQS, EQE owners.",
+      "content_guidelines": "Cover: BMW/Mercedes 11 kW AC onboard chargers, NACS adapter rollout, BMW Wallbox vs Mercedes-Benz Home Charger, dedicated 48A circuit, clean garage install aesthetics, smart load management for homes with multiple luxury EVs.",
+      "keywords": [
+        "BMW EV charger installation",
+        "Mercedes EV home charging",
+        "luxury EV charger install"
+      ],
+      "tier": "scenario",
+      "buyer_segment": "luxury EV owners in Edina, Eden Prairie, Minnetonka, and Wayzata",
+      "scenario_angle": "Your BMW iX or Mercedes EQS deserves an installation as refined as the vehicle \u2014 clean conduit work, branded charger, and a permit-certified finish."
+    },
+    {
+      "slug": "volkswagen-audi-ev-charger-installation",
+      "name": "Volkswagen & Audi EV Charger Installation",
+      "short_description": "MEB-platform home charging for VW ID.4, ID.Buzz and Audi Q4 e-tron, Q8 e-tron owners.",
+      "content_guidelines": "Cover: VW/Audi MEB platform 11 kW AC charging, J1772 connector with NACS adapter future, 48A circuit, Emporia or Wallbox pairing, ID.4 cold-weather range in Minnesota, garage vs outdoor install for SUV owners.",
+      "keywords": [
+        "VW ID.4 charger installation",
+        "Audi Q4 e-tron home charging",
+        "Volkswagen EV charger"
+      ],
+      "tier": "scenario",
+      "buyer_segment": "VW and Audi EV owners in Minnesota suburbs",
+      "scenario_angle": "The ID.4 is one of Minnesota's top-selling EVs \u2014 here's the proper 48A home setup that keeps it ready for every commute and weekend trip."
+    },
+    {
+      "slug": "two-ev-household-dual-charger",
+      "name": "Two-EV Household Dual Charger Installation",
+      "short_description": "Smart load-managed dual charger setup for homes with two electric vehicles.",
+      "content_guidelines": "Cover: load sharing between two circuits, panel capacity for dual EVs, smart load management (Emporia, Wallbox Power Boost), cost vs running two separate circuits, scheduling to avoid peak demand, permit for dual circuit addition.",
+      "keywords": [
+        "two EV charger installation",
+        "dual EV home charging",
+        "load sharing EV charger"
+      ],
+      "tier": "scenario",
+      "buyer_segment": "two-EV households needing both vehicles charged overnight",
+      "scenario_angle": "Two EVs, one panel \u2014 here's how to charge both overnight without a costly service upgrade using smart load management."
+    },
+    {
+      "slug": "new-construction-ev-rough-in",
+      "name": "New Construction EV Charger Rough-In",
+      "short_description": "EV-ready conduit and circuit rough-in during new home construction or remodel.",
+      "content_guidelines": "Cover: NEC 2023 EV-ready requirements for new construction, rough-in conduit sizing, panel reservation for future 60A circuit, cost savings vs retrofitting, coordination with builder electrician, Minnesota building code.",
+      "keywords": [
+        "new construction EV rough-in",
+        "EV ready home wiring",
+        "EV charger conduit rough-in"
+      ],
+      "tier": "scenario",
+      "buyer_segment": "homebuilders, remodelers, and new construction buyers planning ahead",
+      "scenario_angle": "Adding EV rough-in during construction costs $300 \u2014 doing it after drywall costs $2,000. Here's what to spec while the walls are still open."
+    }
+  ],
+  "pages": {
+    "home": {
+      "sections": [
+        "hero",
+        "trust_bar",
+        "services_overview",
+        "why_choose_us",
+        "process_preview",
+        "rebate_callout",
+        "testimonials",
+        "service_area",
+        "faq_preview",
+        "cta"
+      ],
+      "content_guidelines": "Lead with speed, local expertise, and rebate savings. EV charging is exciting \u2014 match that energy. Include city name naturally. Strong CTA. Mention Xcel Energy / utility rebates prominently. Certifications: EVITP, Tesla Certified, Qmerit."
+    },
+    "about": {
+      "sections": [
+        "hero",
+        "our_story",
+        "mission_values",
+        "why_local_matters",
+        "certifications",
+        "cta"
+      ],
+      "content_guidelines": "Local electricians who own EVs themselves. Founded in the Twin Cities. Emphasize EVITP certification, Tesla/Qmerit partnerships, and community-first approach."
+    },
+    "services": {
+      "sections": [
+        "hero",
+        "services_grid",
+        "process_overview",
+        "rebate_callout",
+        "cta"
+      ],
+      "content_guidelines": "Comprehensive overview of all services. Emphasize permits included, rebate assistance, and certified installers."
+    },
+    "process": {
+      "sections": [
+        "hero",
+        "process_steps",
+        "timeline",
+        "what_to_expect",
+        "permit_explainer",
+        "cta"
+      ],
+      "content_guidelines": "Step 1: Site assessment. Step 2: Permit application. Step 3: Installation day. Step 4: Inspection & sign-off. Step 5: Rebate filing. Be specific about timelines (1\u20133 days typical)."
+    },
+    "faq": {
+      "sections": [
+        "hero",
+        "faq_accordion",
+        "cta"
+      ],
+      "content_guidelines": "10-14 questions. Topics: cost, panel upgrade requirements, permit timeline, which charger brand, cold-weather performance, rebates, HOA permissions, how long installation takes."
+    },
+    "contact": {
+      "sections": [
+        "hero",
+        "contact_form",
+        "contact_info",
+        "service_area_map",
+        "cta"
+      ],
+      "content_guidelines": "Fast quote form. Simple. Mention typical 24-hour response. Phone number prominent. Mention free site assessment."
+    },
+    "reviews": {
+      "sections": [
+        "hero",
+        "testimonials_grid",
+        "cta"
+      ],
+      "content_guidelines": "Reviews emphasizing clean install, transparent pricing, permit-included, and rebate help."
+    },
+    "why_choose_us": {
+      "sections": [
+        "hero",
+        "differentiators",
+        "certifications",
+        "guarantee",
+        "cta"
+      ],
+      "content_guidelines": "EVITP certified, permitted every job, rebate paperwork included, Minnesota-licensed electrician, 5-year workmanship warranty, EV owners themselves."
+    },
+    "team": {
+      "sections": [
+        "hero",
+        "team_members",
+        "certifications",
+        "cta"
+      ],
+      "content_guidelines": "Lead electrician + project manager. Include EV they personally drive. EVITP, Master Electrician license, Tesla Certified installer credentials."
+    },
+    "service_area": {
+      "sections": [
+        "hero",
+        "primary_area",
+        "surrounding_areas",
+        "local_expertise",
+        "cta"
+      ],
+      "content_guidelines": "List all suburbs served. Include local details: utility provider (Xcel, Dakota Electric, Connexus), permit office, EV adoption stats for area."
+    },
+    "rebates_incentives": {
+      "sections": [
+        "hero",
+        "federal_incentive",
+        "state_incentive",
+        "utility_rebates",
+        "how_we_help",
+        "cta"
+      ],
+      "content_guidelines": "Federal 30C tax credit (up to $1,000 for homeowners). Minnesota EV rebate programs. Xcel Energy $500 rebate. Dakota Electric rebates. We file paperwork. This page is a major conversion driver."
+    },
+    "licenses_certifications": {
+      "sections": [
+        "hero",
+        "certifications_list",
+        "why_it_matters",
+        "cta"
+      ],
+      "content_guidelines": "EVITP Certified Electrician, Minnesota Master Electrician License, Tesla Certified Installer, Qmerit Network Partner, NFPA 70 compliance."
+    },
+    "privacy_policy": {
+      "is_legal": true,
+      "noindex": true,
+      "content_guidelines": "Standard privacy policy."
+    },
+    "terms_of_use": {
+      "is_legal": true,
+      "noindex": true,
+      "content_guidelines": "Standard terms of service."
+    }
+  },
+  "blog_topics": [
+    {
+      "slug_pattern": "ev-charger-installation-cost-{city}",
+      "title_pattern": "How Much Does EV Charger Installation Cost in {city}?",
+      "content_guidelines": "Break down real cost ranges: charger hardware, labor, permit, panel upgrade if needed. Include {city} permit fees. Mention rebates that reduce net cost."
+    },
+    {
+      "slug_pattern": "best-home-ev-charger-{city}",
+      "title_pattern": "Best Home EV Chargers for {city} Homeowners in 2025",
+      "content_guidelines": "Compare top Level 2 chargers: Tesla Wall Connector, ChargePoint Home Flex, Emporia Eve Pro, Wallbox Pulsar Plus. Cold-weather performance matters in Minnesota."
+    },
+    {
+      "slug_pattern": "xcel-energy-ev-rebate-{city}",
+      "title_pattern": "How to Claim Your Xcel Energy EV Charger Rebate in {city}",
+      "content_guidelines": "Step-by-step Xcel Energy rebate process. Include eligibility, application timeline, rebate amount ($500). Mention we handle paperwork."
+    },
+    {
+      "slug_pattern": "ev-charger-permit-{city}",
+      "title_pattern": "Do You Need a Permit for EV Charger Installation in {city}?",
+      "content_guidelines": "Yes, permits are required. Explain the {city} permit process, inspection steps, and why permitted installs protect homeowners. Position permit-included service."
+    },
+    {
+      "slug_pattern": "minnesota-winter-ev-charging-tips",
+      "title_pattern": "Minnesota Winter EV Charging: What Every {city} Driver Needs to Know",
+      "content_guidelines": "Cold-weather battery impact, preconditioning, garage charging advantages in MN winters, heated charger cables, trickle charge maintenance."
+    }
+  ],
+  "content_tone": "Knowledgeable and enthusiastic about EVs. Clear and helpful \u2014 like advice from a neighbor who happens to be a master electrician. Transparent about costs. Action-oriented. Minnesota-proud.",
+  "seo_guidelines": "Each page needs unique title, description, and 4-6 keywords. Lead titles with city+service. Include 'Minnesota', 'Twin Cities', or specific city. Key terms: 'EVITP certified', 'permitted installation', 'rebate assistance'. Avoid generic filler \u2014 every sentence should answer a real question."
+}

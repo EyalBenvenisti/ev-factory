@@ -1,0 +1,138 @@
+{
+  "site_slug": "edina-ev-charger",
+  "vertical": "ev-charger-installation",
+  "domain": "EdinaEVCharger.com",
+  "business": {
+    "name": "Edina EV Charger Installation",
+    "phone": "(952) 400-1122",
+    "email": "info@edinaevcharger.com",
+    "address": {
+      "street": "3900 W 70th St, Suite 100",
+      "city": "Edina",
+      "state": "MN",
+      "zip": "55435",
+      "county": "Hennepin County"
+    },
+    "geo": {
+      "lat": 44.8897,
+      "lng": -93.3499
+    },
+    "hours": {
+      "regular": "Mon-Fri: 7:30am-5:30pm, Sat: 8:00am-2:00pm",
+      "emergency": "Same-Day Quotes Available"
+    },
+    "founded_year": 2020,
+    "license_number": "MN-EA-13344",
+    "social": {
+      "facebook": "",
+      "instagram": "",
+      "google_business": ""
+    }
+  },
+  "services": {
+    "use_vertical_defaults": true,
+    "extra_services": [
+      "bmw-mercedes-luxury-ev-charger",
+      "volkswagen-audi-ev-charger-installation"
+    ],
+    "featured_service": "tesla-wall-connector-installation"
+  },
+  "service_area": {
+    "primary_city": "Edina",
+    "surrounding_areas": [
+      "Minneapolis",
+      "St. Louis Park",
+      "Eden Prairie",
+      "Bloomington",
+      "Richfield",
+      "Hopkins",
+      "Minnetonka"
+    ],
+    "region_name": "Edina & South Minneapolis",
+    "local_details": "Edina consistently ranks among the top EV adoption cities in Minnesota. Newer luxury homes near Centennial Lakes and the Country Club district often have 200A service and attached garages \u2014 streamlining installation. Xcel Energy is the utility provider. The Edina building inspections department is known for professional, efficient permit processing."
+  },
+  "team": [
+    {
+      "name": "Chris Larson",
+      "role": "Owner / Master Electrician",
+      "bio": "Edina homeowner and Rivian R1T owner. Has completed 250+ residential EV installs in Edina and surrounding areas. Known for clean, code-perfect work.",
+      "certifications": [
+        "EVITP Certified Electrician",
+        "Minnesota Master Electrician License",
+        "Tesla Certified Installer",
+        "Rivian Preferred Installer"
+      ]
+    },
+    {
+      "name": "Jennifer Patel",
+      "role": "Client Relations & Permit Coordinator",
+      "bio": "Manages every Edina project from first quote to rebate check. Former Xcel Energy residential program manager.",
+      "certifications": [
+        "EVITP Certified",
+        "Xcel Energy Qualified Contractor"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Angela K.",
+      "location": "Edina, MN",
+      "rating": 5,
+      "text": "We were not sure our 1960s panel could handle a charger. Chris came out, did the full inspection, and gave us a clear written report with two options. No pressure, just data. When we were ready six months later, the plan was already done.",
+      "service": "ev-readiness-inspection",
+      "source": "Google"
+    },
+    {
+      "name": "David H.",
+      "location": "Edina, MN",
+      "rating": 5,
+      "text": "Flawless Tesla Wall Connector install in my garage. Chris knew the Gen 3 specs cold \u2014 ran the 60A circuit exactly where it needed to go. Clean, fast, and permit-included.",
+      "service": "tesla-wall-connector-installation",
+      "source": "Google"
+    },
+    {
+      "name": "Susan B.",
+      "location": "Edina, MN",
+      "rating": 5,
+      "text": "I had three other quotes. Edina EV Charger was not the cheapest but they were the only ones who mentioned the Xcel rebate AND the federal tax credit. After both, they were actually the best value.",
+      "service": "rebate-and-utility-program-assistance",
+      "source": "Nextdoor"
+    }
+  ],
+  "faqs_seed": [
+    {
+      "question": "What is the best EV charger for Edina homes?",
+      "answer_guidance": "For Tesla owners: Tesla Wall Connector Gen 3. For all others: ChargePoint Home Flex or Emporia Eve Pro. All are Xcel Energy rebate-eligible."
+    },
+    {
+      "question": "Do Edina homes need a panel upgrade for an EV charger?",
+      "answer_guidance": "Most newer Edina homes have 200A service and can accommodate a 40-50A charger circuit without upgrade. Older homes (pre-1980) may need an assessment. We check for free."
+    }
+  ],
+  "images": {
+    "before_after_dir": "shared",
+    "image_count": 48,
+    "naming_pattern": "ev-install-{nn}.jpg"
+  },
+  "seo": {
+    "site_url": "https://edinaevcharger.com",
+    "default_keywords": [
+      "EV charger installation Edina MN",
+      "Tesla charger Edina",
+      "Edina home EV charging"
+    ],
+    "og_image": "/og-image.png"
+  },
+  "deployment": {
+    "vercel_project_name": "edina-ev-charger",
+    "custom_domain": "edinaevcharger.com",
+    "github_repo": "EyalBenvenisti/edina-ev-charger",
+    "slug": "edina-ev-charger"
+  },
+  "variation_seed": 44,
+  "extra_services": [
+    "bmw-mercedes-luxury-ev-charger",
+    "volkswagen-audi-ev-charger-installation",
+    "garage-and-outdoor-charger-installation"
+  ]
+}

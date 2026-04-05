@@ -1,0 +1,82 @@
+[
+  {
+    "filename": "hero-home.webp",
+    "label": "hero-home",
+    "cached": true
+  },
+  {
+    "filename": "hero-blog-cost.webp",
+    "label": "hero-blog-cost",
+    "cached": true
+  },
+  {
+    "filename": "hero-blog-winter.webp",
+    "label": "hero-blog-winter",
+    "cached": true
+  },
+  {
+    "filename": "hero-blog-permit.webp",
+    "label": "hero-blog-permit",
+    "cached": false
+  },
+  {
+    "filename": "hero-blog-rebate.webp",
+    "label": "hero-blog-rebate",
+    "cached": true
+  },
+  {
+    "filename": "svc-home-ev-charger-installation.webp",
+    "label": "home-ev-charger-installation",
+    "cached": true
+  },
+  {
+    "filename": "svc-tesla-wall-connector-installation.webp",
+    "label": "tesla-wall-connector-installation",
+    "cached": true
+  },
+  {
+    "filename": "svc-panel-upgrade-for-ev-charger.webp",
+    "label": "panel-upgrade-for-ev-charger",
+    "cached": true
+  },
+  {
+    "filename": "svc-ev-charger-permit-and-inspection.webp",
+    "label": "ev-charger-permit-and-inspection",
+    "cached": true
+  },
+  {
+    "filename": "svc-ev-charger-repair-service.webp",
+    "label": "ev-charger-repair-service",
+    "cached": true
+  },
+  {
+    "filename": "svc-ev-readiness-inspection.webp",
+    "label": "ev-readiness-inspection",
+    "cached": true
+  },
+  {
+    "filename": "svc-rebate-and-utility-program-assistance.webp",
+    "label": "rebate-and-utility-program-assistance",
+    "cached": true
+  },
+  {
+    "filename": "svc-hyundai-kia-ev-charger-installation.webp",
+    "label": "hyundai-kia-ev-charger-installation",
+    "cached": true
+  },
+  {
+    "filename": "svc-rv-and-high-power-outlet-installation.webp",
+    "label": "rv-and-high-power-outlet-installation",
+    "cached": false
+  },
+  {
+    "filename": "svc-two-ev-household-dual-charger.webp",
+    "label": "two-ev-household-dual-charger",
+    "cached": false
+  },
+  {
+    "filename": "svc-ford-f150-lightning-charger-installation.webp",
+    "label": "ford-f150-lightning-charger-installation",
+    "cached": false
+  }
+]

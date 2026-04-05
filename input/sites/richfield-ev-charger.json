@@ -1,0 +1,136 @@
+{
+  "site_slug": "richfield-ev-charger",
+  "vertical": "ev-charger-installation",
+  "domain": "RichfieldEVCharger.com",
+  "business": {
+    "name": "Richfield EV Charger Installation",
+    "phone": "(612) 400-3311",
+    "email": "info@richfieldevcharger.com",
+    "address": {
+      "street": "6335 Penn Ave S, Suite 201",
+      "city": "Richfield",
+      "state": "MN",
+      "zip": "55423",
+      "county": "Hennepin County"
+    },
+    "geo": {
+      "lat": 44.8761,
+      "lng": -93.2836
+    },
+    "hours": {
+      "regular": "Mon-Fri: 7:00am-6:00pm, Sat: 8:00am-3:00pm",
+      "emergency": "Same-Day Quotes Available"
+    },
+    "founded_year": 2021,
+    "license_number": "MN-EA-13755",
+    "social": {
+      "facebook": "",
+      "instagram": "",
+      "google_business": ""
+    }
+  },
+  "services": {
+    "use_vertical_defaults": true,
+    "extra_services": [
+      "chevy-equinox-ev-blazer-ev-charger",
+      "hyundai-kia-ev-charger-installation"
+    ],
+    "featured_service": "panel-upgrade-for-ev-charger"
+  },
+  "service_area": {
+    "primary_city": "Richfield",
+    "surrounding_areas": [
+      "Minneapolis",
+      "Bloomington",
+      "Edina",
+      "South Minneapolis",
+      "Fort Snelling",
+      "Nokomis",
+      "Minnehaha"
+    ],
+    "region_name": "South Minneapolis & Richfield",
+    "local_details": "Richfield is an inner-ring suburb with a mix of 1950s-1970s homes that often have older 100A or 150A panels requiring evaluation or upgrade before Level 2 charger installation. This makes us experts in panel assessments and upgrades in the area. Utility is Xcel Energy. Easy permit process through Richfield's inspections department."
+  },
+  "team": [
+    {
+      "name": "Jose Martinez",
+      "role": "Owner / EVITP Electrician",
+      "bio": "Richfield homeowner who upgraded his own panel for an EV charger in 2020. Now helps neighbors do the same. Specializes in older home panel work.",
+      "certifications": [
+        "EVITP Certified Electrician",
+        "Minnesota Journeyman Electrician License",
+        "Qmerit Network Partner"
+      ]
+    },
+    {
+      "name": "Maria Santos",
+      "role": "Customer Coordinator",
+      "bio": "Bilingual (English/Spanish) customer coordinator. Manages scheduling, permits, and rebate paperwork for Richfield clients.",
+      "certifications": [
+        "EVITP Certified"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Carlos V.",
+      "location": "Richfield, MN",
+      "rating": 5,
+      "text": "Our 1963 house had a 100A panel. Jose evaluated it, explained our options clearly, upgraded us to 200A, and installed the charger all in one week. Outstanding work.",
+      "service": "panel-upgrade-for-ev-charger",
+      "source": "Google"
+    },
+    {
+      "name": "Nadia W.",
+      "location": "Richfield, MN",
+      "rating": 5,
+      "text": "I was worried about cost with an older home. Jose gave me an honest assessment \u2014 my panel was fine. Just needed a 40A circuit. Total cost after Xcel rebate was $180. No upsell.",
+      "service": "ev-readiness-inspection",
+      "source": "Google"
+    },
+    {
+      "name": "Frank D.",
+      "location": "Richfield, MN",
+      "rating": 5,
+      "text": "Bilingual service made all the difference. Maria handled everything in Spanish for my parents' home. Professional and respectful.",
+      "service": "home-ev-charger-installation",
+      "source": "Facebook"
+    }
+  ],
+  "faqs_seed": [
+    {
+      "question": "Do older Richfield homes need a panel upgrade for an EV charger?",
+      "answer_guidance": "Many Richfield homes were built in the 1950s-70s with 100A service. An EV charger needs 40-50A dedicated circuit. We assess for free \u2014 some homes are fine, others need an upgrade. We quote both options."
+    },
+    {
+      "question": "How affordable is EV charger installation in Richfield?",
+      "answer_guidance": "We keep pricing honest. Basic install on an existing 200A panel starts at $400. After Xcel $500 rebate + federal 30C credit, many Richfield customers pay near zero out of pocket."
+    }
+  ],
+  "images": {
+    "before_after_dir": "shared",
+    "image_count": 48,
+    "naming_pattern": "ev-install-{nn}.jpg"
+  },
+  "seo": {
+    "site_url": "https://richfieldevcharger.com",
+    "default_keywords": [
+      "EV charger installation Richfield MN",
+      "panel upgrade EV charger Richfield",
+      "Richfield Level 2 EV charging"
+    ],
+    "og_image": "/og-image.png"
+  },
+  "deployment": {
+    "vercel_project_name": "richfield-ev-charger",
+    "custom_domain": "richfieldevcharger.com",
+    "github_repo": "EyalBenvenisti/richfield-ev-charger",
+    "slug": "richfield-ev-charger"
+  },
+  "variation_seed": 77,
+  "extra_services": [
+    "chevy-equinox-ev-blazer-ev-charger",
+    "hyundai-kia-ev-charger-installation",
+    "multifamily-and-hoa-ev-charging"
+  ]
+}

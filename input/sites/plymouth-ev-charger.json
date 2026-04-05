@@ -1,0 +1,138 @@
+{
+  "site_slug": "plymouth-ev-charger",
+  "vertical": "ev-charger-installation",
+  "domain": "PlymouthMNEVCharger.com",
+  "business": {
+    "name": "Plymouth MN EV Charger Installation",
+    "phone": "(763) 400-6655",
+    "email": "info@plymouthevcharger.com",
+    "address": {
+      "street": "3001 Harbor Lane N, Suite 103",
+      "city": "Plymouth",
+      "state": "MN",
+      "zip": "55447",
+      "county": "Hennepin County"
+    },
+    "geo": {
+      "lat": 44.955,
+      "lng": -93.4555
+    },
+    "hours": {
+      "regular": "Mon-Fri: 7:00am-6:00pm, Sat: 8:00am-3:00pm",
+      "emergency": "Same-Day Quotes Available"
+    },
+    "founded_year": 2020,
+    "license_number": "MN-EA-13622",
+    "social": {
+      "facebook": "",
+      "instagram": "",
+      "google_business": ""
+    }
+  },
+  "services": {
+    "use_vertical_defaults": true,
+    "extra_services": [
+      "rivian-r1t-r1s-charger-installation",
+      "two-ev-household-dual-charger"
+    ],
+    "featured_service": "home-ev-charger-installation"
+  },
+  "service_area": {
+    "primary_city": "Plymouth",
+    "surrounding_areas": [
+      "Maple Grove",
+      "Wayzata",
+      "Minnetonka",
+      "Golden Valley",
+      "New Hope",
+      "Crystal",
+      "Brooklyn Park"
+    ],
+    "region_name": "Northwest Metro",
+    "local_details": "Plymouth is one of the fastest-growing cities in the Twin Cities metro and has a high density of newer homes with modern 200A panels. The city's large corporate park on Highway 55 creates significant demand for workplace EV charging. Xcel Energy serves Plymouth. Plymouth's Community Development department processes electrical permits efficiently."
+  },
+  "team": [
+    {
+      "name": "Greg Carlson",
+      "role": "Owner / EVITP Certified Master Electrician",
+      "bio": "Plymouth resident and Hyundai IONIQ 5 owner. Specializes in both residential and commercial EV installs across the northwest metro. 15 years electrical experience.",
+      "certifications": [
+        "EVITP Certified Electrician",
+        "Minnesota Master Electrician License",
+        "Qmerit Network Partner",
+        "ChargePoint Certified Installer"
+      ]
+    },
+    {
+      "name": "Kim Anderson",
+      "role": "Commercial Projects Manager",
+      "bio": "Manages Plymouth commercial EV charging projects, including fleet depot design and workplace EVSE deployments.",
+      "certifications": [
+        "EVITP Certified",
+        "Xcel Energy Qualified Contractor"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Steve M.",
+      "location": "Plymouth, MN",
+      "rating": 5,
+      "text": "Greg installed a 48A ChargePoint Home Flex in my garage. In and out in 3 hours. The permit was on the wall before he left. Clean, professional, and exactly what was quoted.",
+      "service": "home-ev-charger-installation",
+      "source": "Google"
+    },
+    {
+      "name": "Laura J.",
+      "location": "Plymouth, MN",
+      "rating": 5,
+      "text": "Our company fleet is transitioning to EVs. Plymouth EV Charger designed our depot charging setup for 12 vehicles, coordinated with Xcel on demand management, and the install was done in two days.",
+      "service": "fleet-ev-charging-depot",
+      "source": "Google"
+    },
+    {
+      "name": "Tom K.",
+      "location": "Plymouth, MN",
+      "rating": 5,
+      "text": "Best contractor experience I have had in 20 years of homeownership. On time, on budget, permit included, rebate filed. That is all I wanted.",
+      "service": "home-ev-charger-installation",
+      "source": "Yelp"
+    }
+  ],
+  "faqs_seed": [
+    {
+      "question": "How long does it take to get an EV charger permit in Plymouth, MN?",
+      "answer_guidance": "Plymouth typically processes electrical permits in 1-3 business days. We handle the application and schedule the inspection \u2014 no hassle for you."
+    },
+    {
+      "question": "Does Plymouth MN have incentives for workplace EV charging?",
+      "answer_guidance": "Yes. Xcel Energy's Commercial EV charging program offers up to $2,500 for workplace EVSE. We handle the application as part of the project."
+    }
+  ],
+  "images": {
+    "before_after_dir": "shared",
+    "image_count": 48,
+    "naming_pattern": "ev-install-{nn}.jpg"
+  },
+  "seo": {
+    "site_url": "https://plymouthevcharger.com",
+    "default_keywords": [
+      "EV charger installation Plymouth MN",
+      "Plymouth Minnesota Level 2 charger",
+      "workplace EV charging Plymouth"
+    ],
+    "og_image": "/og-image.png"
+  },
+  "deployment": {
+    "vercel_project_name": "plymouth-ev-charger",
+    "custom_domain": "plymouthevcharger.com",
+    "github_repo": "EyalBenvenisti/plymouth-ev-charger",
+    "slug": "plymouth-ev-charger"
+  },
+  "variation_seed": 66,
+  "extra_services": [
+    "rivian-r1t-r1s-charger-installation",
+    "two-ev-household-dual-charger",
+    "garage-and-outdoor-charger-installation"
+  ]
+}

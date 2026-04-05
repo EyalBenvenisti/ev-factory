@@ -1,0 +1,138 @@
+{
+  "site_slug": "bloomington-ev-charger",
+  "vertical": "ev-charger-installation",
+  "domain": "BloomingtonEVCharger.com",
+  "business": {
+    "name": "Bloomington EV Charger Installation",
+    "phone": "(952) 400-5566",
+    "email": "info@bloomingtonevcharger.com",
+    "address": {
+      "street": "7900 International Dr, Suite 300",
+      "city": "Bloomington",
+      "state": "MN",
+      "zip": "55425",
+      "county": "Hennepin County"
+    },
+    "geo": {
+      "lat": 44.8408,
+      "lng": -93.3477
+    },
+    "hours": {
+      "regular": "Mon-Fri: 7:00am-6:00pm, Sat: 8:00am-4:00pm",
+      "emergency": "Same-Day Quotes Available"
+    },
+    "founded_year": 2019,
+    "license_number": "MN-EA-13198",
+    "social": {
+      "facebook": "",
+      "instagram": "",
+      "google_business": ""
+    }
+  },
+  "services": {
+    "use_vertical_defaults": true,
+    "extra_services": [
+      "chevy-equinox-ev-blazer-ev-charger",
+      "new-construction-ev-rough-in"
+    ],
+    "featured_service": "commercial-ev-charging-stations"
+  },
+  "service_area": {
+    "primary_city": "Bloomington",
+    "surrounding_areas": [
+      "Richfield",
+      "Edina",
+      "Eden Prairie",
+      "Burnsville",
+      "Savage",
+      "Prior Lake",
+      "Minneapolis Airport Area"
+    ],
+    "region_name": "South Metro",
+    "local_details": "Bloomington is home to the Mall of America, major corporate campuses, and a dense residential base. High demand for both residential chargers and commercial EVSE at hotels, offices, and retail. Utility provider is Xcel Energy. Bloomington's permit office is known for quick turnaround. The city is part of the Minnesota Department of Commerce EV corridor program."
+  },
+  "team": [
+    {
+      "name": "Tony Nguyen",
+      "role": "Owner / EVITP Certified Electrician",
+      "bio": "Bloomington resident and Chevy Bolt owner. Specializes in commercial EV charging for Bloomington's hotel and office corridor near the airport. 14 years in commercial electrical.",
+      "certifications": [
+        "EVITP Certified Electrician",
+        "Minnesota Master Electrician License",
+        "ChargePoint Certified Installer",
+        "Qmerit Network Partner"
+      ]
+    },
+    {
+      "name": "Sandra Kim",
+      "role": "Commercial Projects Coordinator",
+      "bio": "Manages commercial EV charging projects for Bloomington businesses. Handles utility coordination with Xcel Energy and city permits.",
+      "certifications": [
+        "EVITP Certified",
+        "Project Management Professional (PMP)"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Kevin P.",
+      "location": "Bloomington, MN",
+      "rating": 5,
+      "text": "Managing 18 commercial chargers across two properties was a headache until we set up a maintenance plan with Bloomington EV Charger. Quarterly inspections, firmware updates, and one phone number. Worth every penny.",
+      "service": "ev-charger-repair-service",
+      "source": "Google"
+    },
+    {
+      "name": "Dr. Lena R.",
+      "location": "Bloomington, MN",
+      "rating": 5,
+      "text": "We added chargers at our clinic for patients and staff. Tony understood our scheduling constraints, worked around patient hours, and the project was done without a single day of disruption.",
+      "service": "commercial-ev-charging-stations",
+      "source": "Google"
+    },
+    {
+      "name": "Brad M.",
+      "location": "Bloomington, MN",
+      "rating": 5,
+      "text": "Our hotel needed chargers that guests could actually pay for. They planned everything \u2014 trenching, payment platform, signage \u2014 and the first four chargers were live before our spring season.",
+      "service": "commercial-ev-charging-stations",
+      "source": "Facebook"
+    }
+  ],
+  "faqs_seed": [
+    {
+      "question": "Does Bloomington have rebates for EV charger installation?",
+      "answer_guidance": "Xcel Energy offers a $500 rebate for qualifying Level 2 chargers. Federal 30C tax credit covers 30% of hardware + installation up to $1,000. We file both for you."
+    },
+    {
+      "question": "Can you install commercial EV chargers near the Mall of America area?",
+      "answer_guidance": "Yes. We specialize in commercial EVSE for Bloomington's retail, hotel, and office corridor. We handle load management, permits, and payment platform setup."
+    }
+  ],
+  "images": {
+    "before_after_dir": "shared",
+    "image_count": 48,
+    "naming_pattern": "ev-install-{nn}.jpg"
+  },
+  "seo": {
+    "site_url": "https://bloomingtonevcharger.com",
+    "default_keywords": [
+      "EV charger installation Bloomington MN",
+      "commercial EV charging Bloomington",
+      "Bloomington Level 2 EV charger"
+    ],
+    "og_image": "/og-image.png"
+  },
+  "deployment": {
+    "vercel_project_name": "bloomington-ev-charger",
+    "custom_domain": "bloomingtonevcharger.com",
+    "github_repo": "EyalBenvenisti/bloomington-ev-charger",
+    "slug": "bloomington-ev-charger"
+  },
+  "variation_seed": 33,
+  "extra_services": [
+    "chevy-equinox-ev-blazer-ev-charger",
+    "new-construction-ev-rough-in",
+    "commercial-ev-charging-stations"
+  ]
+}

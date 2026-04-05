@@ -1,0 +1,138 @@
+{
+  "site_slug": "minnetonka-ev-charger",
+  "vertical": "ev-charger-installation",
+  "domain": "MinnetonkaEVCharger.com",
+  "business": {
+    "name": "Minnetonka EV Charger Installation",
+    "phone": "(952) 400-8877",
+    "email": "info@minnetonkaevcharger.com",
+    "address": {
+      "street": "11522 Minnetonka Blvd, Suite 201",
+      "city": "Minnetonka",
+      "state": "MN",
+      "zip": "55305",
+      "county": "Hennepin County"
+    },
+    "geo": {
+      "lat": 44.9211,
+      "lng": -93.4687
+    },
+    "hours": {
+      "regular": "Mon-Fri: 7:00am-6:00pm, Sat: 8:00am-3:00pm",
+      "emergency": "Same-Day Quotes Available"
+    },
+    "founded_year": 2021,
+    "license_number": "MN-EA-13501",
+    "social": {
+      "facebook": "",
+      "instagram": "",
+      "google_business": ""
+    }
+  },
+  "services": {
+    "use_vertical_defaults": true,
+    "extra_services": [
+      "volkswagen-audi-ev-charger-installation",
+      "bmw-mercedes-luxury-ev-charger"
+    ],
+    "featured_service": "home-ev-charger-installation"
+  },
+  "service_area": {
+    "primary_city": "Minnetonka",
+    "surrounding_areas": [
+      "Eden Prairie",
+      "Wayzata",
+      "Deephaven",
+      "Orono",
+      "Plymouth",
+      "Hopkins",
+      "St. Louis Park"
+    ],
+    "region_name": "Lake Minnetonka Area",
+    "local_details": "Minnetonka and the Lake Minnetonka area feature large lakefront properties and luxury homes with spacious garages \u2014 often requiring longer conduit runs from panels to charging locations. Xcel Energy is the primary utility. Many Minnetonka homes have solar systems, creating excellent opportunities for integrated EV + solar charging."
+  },
+  "team": [
+    {
+      "name": "Nathan Berg",
+      "role": "Owner / EVITP Electrician",
+      "bio": "Minnetonka resident who installed the first home EV charger in his neighborhood in 2018. Now services the entire Lake Minnetonka area. Drives a Polestar 2.",
+      "certifications": [
+        "EVITP Certified Electrician",
+        "Minnesota Master Electrician License",
+        "Tesla Certified Installer",
+        "SolarEdge Certified Installer"
+      ]
+    },
+    {
+      "name": "Lisa Thompson",
+      "role": "Project Coordinator",
+      "bio": "Manages permitting and scheduling for Minnetonka and Lake Minnetonka area projects.",
+      "certifications": [
+        "EVITP Certified",
+        "Xcel Energy Qualified Contractor"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Paul G.",
+      "location": "Minnetonka, MN",
+      "rating": 5,
+      "text": "Nathan ran conduit 60 feet from our panel to the garage \u2014 clean work, all in the wall, no exposed conduit. Exactly what we wanted for our Orono lakehouse. The Tesla Wall Connector looks like it belongs there.",
+      "service": "tesla-wall-connector-installation",
+      "source": "Google"
+    },
+    {
+      "name": "Dana S.",
+      "location": "Minnetonka, MN",
+      "rating": 5,
+      "text": "We have solar and wanted to maximize off-peak charging. Nathan set up our Emporia charger to only run on solar surplus. Brilliant setup. Power bill actually went down.",
+      "service": "tesla-powerwall-solar-integration",
+      "source": "Google"
+    },
+    {
+      "name": "Rick N.",
+      "location": "Deephaven, MN",
+      "rating": 5,
+      "text": "Needed a NEMA 14-50 for our RV and an EV charger in the same garage. Nathan designed it to share the load and installed both in one visit. Exactly right.",
+      "service": "garage-outdoor-charger-installation",
+      "source": "Nextdoor"
+    }
+  ],
+  "faqs_seed": [
+    {
+      "question": "Can I charge my EV using my home solar panels in Minnetonka?",
+      "answer_guidance": "Yes. We set up solar-priority charging using smart charger apps. Pairs with SolarEdge and Enphase inverters. Charge mostly for free on sunny days."
+    },
+    {
+      "question": "What if my garage is far from the electrical panel?",
+      "answer_guidance": "Long conduit runs are common in Minnetonka. We route through walls or underground. Cost depends on distance but we always provide a fixed quote upfront."
+    }
+  ],
+  "images": {
+    "before_after_dir": "shared",
+    "image_count": 48,
+    "naming_pattern": "ev-install-{nn}.jpg"
+  },
+  "seo": {
+    "site_url": "https://minnetonkaevcharger.com",
+    "default_keywords": [
+      "EV charger installation Minnetonka MN",
+      "Lake Minnetonka EV charger",
+      "Minnetonka home charging"
+    ],
+    "og_image": "/og-image.png"
+  },
+  "deployment": {
+    "vercel_project_name": "minnetonka-ev-charger",
+    "custom_domain": "minnetonkaevcharger.com",
+    "github_repo": "EyalBenvenisti/minnetonka-ev-charger",
+    "slug": "minnetonka-ev-charger"
+  },
+  "variation_seed": 55,
+  "extra_services": [
+    "volkswagen-audi-ev-charger-installation",
+    "bmw-mercedes-luxury-ev-charger",
+    "multifamily-and-hoa-ev-charging"
+  ]
+}
