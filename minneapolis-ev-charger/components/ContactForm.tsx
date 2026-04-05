@@ -21,6 +21,7 @@ export default function ContactForm({ services }: ContactFormProps) {
       phone: formData.get("phone"),
       address: formData.get("address"),
       service: formData.get("service"),
+      preferred_time: formData.get("preferred_time") ?? "",
       message: formData.get("message"),
       _gotcha: formData.get("_gotcha"),
       source_page: typeof window !== "undefined" ? window.location.pathname : "/",
@@ -154,13 +155,29 @@ export default function ContactForm({ services }: ContactFormProps) {
       </div>
 
       <div>
+        <label htmlFor="preferred_time" className="block text-sm font-medium text-gray-700 mb-1">
+          Best Time to Call
+        </label>
+        <select
+          id="preferred_time"
+          name="preferred_time"
+          className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500"
+        >
+          <option value="">Any time works</option>
+          <option>Morning (8am–12pm)</option>
+          <option>Afternoon (12pm–5pm)</option>
+          <option>Evening (5pm–8pm)</option>
+          <option>Anytime works</option>
+        </select>
+      </div>
+
+      <div>
         <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-1">
-          Message <span className="text-red-500">*</span>
+          Message
         </label>
         <textarea
           id="message"
           name="message"
-          required
           rows={4}
           className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500"
           placeholder="Tell us about your situation..."

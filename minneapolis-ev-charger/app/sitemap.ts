@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/why-choose-us`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/service-area`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/rebates-incentives`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${baseUrl}/ev-cost-calculator`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/licenses-certifications`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
   ];
 

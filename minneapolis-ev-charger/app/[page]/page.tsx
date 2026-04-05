@@ -78,6 +78,7 @@ export default function StaticPage({ params }: StaticPageProps) {
         />
         <section className="py-16 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="sr-only">All Services</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {siteConfig.services.map((service) => (
                 <ServiceCard key={service.slug} service={service} />
@@ -211,6 +212,7 @@ export default function StaticPage({ params }: StaticPageProps) {
         />
         <section className="py-16 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="sr-only">Installation Steps</h2>
             <ProcessSteps steps={process.steps} />
           </div>
         </section>

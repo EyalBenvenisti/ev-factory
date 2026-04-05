@@ -64,7 +64,12 @@ export default function SiteHeader() {
           >
             {mainLinks.map((link) =>
               link.hasDropdown ? (
-                <div key={link.href} className="relative -my-2 py-2">
+                <div
+                  key={link.href}
+                  className="relative -my-2 py-2"
+                  onMouseEnter={() => setServicesOpen(true)}
+                  onMouseLeave={() => setServicesOpen(false)}
+                >
                   <div className="inline-flex items-center gap-0.5">
                     <Link
                       href={link.href}
@@ -165,7 +170,7 @@ export default function SiteHeader() {
         ref={drawerRef}
         className={`fixed inset-y-0 right-0 z-50 flex w-full max-w-xs flex-col border-l border-slate-200 bg-white text-slate-900 shadow-2xl transition-transform duration-300 ease-in-out lg:hidden ${mobileOpen ? "translate-x-0" : "translate-x-full"}`}
         aria-hidden={!mobileOpen}
-        inert={!mobileOpen || undefined}
+        {...(!mobileOpen ? { inert: "" as unknown as boolean } : {})}
       >
         <div className="flex h-16 items-center justify-between border-b border-slate-200 px-5 sm:h-20">
           <Link href="/" onClick={() => setMobileOpen(false)} className="text-base font-semibold tracking-tight text-slate-900">

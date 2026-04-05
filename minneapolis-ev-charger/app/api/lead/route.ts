@@ -1,36 +1,39 @@
 import { NextRequest, NextResponse } from "next/server";
 import { siteConfig } from "@/lib/siteConfig";
+import { kv } from "@vercel/kv";
 
 const WEBHOOK_URL = process.env.LEAD_WEBHOOK_URL || "";
 const FE_API_KEY = process.env.FORWARDEMAIL_API_KEY || "";
 const LEAD_NOTIFY_EMAIL = process.env.LEAD_NOTIFY_EMAIL || "";
+const KV_ENABLED = !!(process.env.KV_REST_API_URL && process.env.KV_REST_API_TOKEN);
 
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
 
-    const { name, email, phone, address, service, message, source_page } = body;
+    const { name, email, phone, address, service, source_page } = body;
+    // Accept both 'message' (contact form) and 'notes' (hero form)
+    const message: string = body.message || body.notes || "";
 
-    // Honeypot spam protection — bots will fill this hidden field
+    // Honeypot check — bots fill this hidden field
     if (body._gotcha) {
-      // Silently accept but discard bot submissions
       return NextResponse.json(
         { success: true, message: "Thank you! We'll contact you shortly." },
         { status: 200 }
       );
     }
 
-    // Validate required fields
-    if (!name || !email || !phone || !message) {
+    // Validate required fields — email is optional (hero form is phone-only)
+    if (!name || !phone) {
       return NextResponse.json(
-        { error: "Missing required fields: name, email, phone, message" },
+        { error: "Missing required fields: name, phone" },
         { status: 400 }
       );
     }
 
-    // Basic email validation
+    // Basic email validation (only if provided)
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailRegex.test(email)) {
+    if (email && !emailRegex.test(email)) {
       return NextResponse.json(
         { error: "Invalid email address" },
         { status: 400 }
@@ -50,10 +53,11 @@ export async function POST(request: NextRequest) {
       site_slug: siteUrl,
       source_page: source_page || "/",
       name,
-      email,
+      email: email || "",
       phone,
       address: address || "",
       service: service || "",
+      preferred_time: body.preferred_time || "",
       message,
       timestamp,
     };
@@ -120,6 +124,19 @@ export async function POST(request: NextRequest) {
         }
       } catch (err) {
         console.error("[lead-email] Failed to send notification:", err);
+      }
+    }
+
+    // ── 4. Write to Vercel KV ────────────────────────────────────────
+    if (KV_ENABLED) {
+      try {
+        const citySlug = siteCity.toLowerCase().replace(/\s+/g, "-");
+        const leadId = `lead:${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
+        await kv.set(leadId, payload);
+        await kv.lpush("leads:all", leadId);
+        await kv.lpush(`leads:${citySlug}`, leadId);
+      } catch (err) {
+        console.error("[lead-kv] Failed to write to KV:", err);
       }
     }
 

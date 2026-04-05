@@ -3,116 +3,116 @@
   "total_images": 16,
   "images": [
     {
-      "filename": "hero-blog-cost.jpg",
-      "path": "/ev-images/hero-blog-cost.jpg",
-      "scene": "",
-      "property_type": "",
-      "description": ""
+      "filename": "hero-blog-cost.webp",
+      "path": "/ev-images/hero-blog-cost.webp",
+      "scene": "garage installation",
+      "property_type": "residence",
+      "description": "hero-blog-cost"
     },
     {
-      "filename": "hero-blog-permit.jpg",
-      "path": "/ev-images/hero-blog-permit.jpg",
-      "scene": "",
-      "property_type": "",
-      "description": ""
+      "filename": "hero-blog-permit.webp",
+      "path": "/ev-images/hero-blog-permit.webp",
+      "scene": "garage installation",
+      "property_type": "residence",
+      "description": "hero-blog-permit"
     },
     {
-      "filename": "hero-blog-rebate.jpg",
-      "path": "/ev-images/hero-blog-rebate.jpg",
-      "scene": "",
-      "property_type": "",
-      "description": ""
+      "filename": "hero-blog-rebate.webp",
+      "path": "/ev-images/hero-blog-rebate.webp",
+      "scene": "garage installation",
+      "property_type": "residence",
+      "description": "hero-blog-rebate"
     },
     {
-      "filename": "hero-blog-winter.jpg",
-      "path": "/ev-images/hero-blog-winter.jpg",
-      "scene": "",
-      "property_type": "",
-      "description": ""
+      "filename": "hero-blog-winter.webp",
+      "path": "/ev-images/hero-blog-winter.webp",
+      "scene": "garage installation",
+      "property_type": "residence",
+      "description": "hero-blog-winter"
     },
     {
-      "filename": "hero-home.jpg",
-      "path": "/ev-images/hero-home.jpg",
-      "scene": "",
-      "property_type": "",
-      "description": ""
+      "filename": "hero-home.webp",
+      "path": "/ev-images/hero-home.webp",
+      "scene": "garage installation",
+      "property_type": "residence",
+      "description": "hero-home"
     },
     {
-      "filename": "svc-ev-charger-permit-and-inspection.jpg",
-      "path": "/ev-images/svc-ev-charger-permit-and-inspection.jpg",
-      "scene": "",
-      "property_type": "",
-      "description": ""
+      "filename": "svc-ev-charger-permit-and-inspection.webp",
+      "path": "/ev-images/svc-ev-charger-permit-and-inspection.webp",
+      "scene": "garage installation",
+      "property_type": "residence",
+      "description": "EV Charger Permit & Inspection"
     },
     {
-      "filename": "svc-ev-charger-repair-service.jpg",
-      "path": "/ev-images/svc-ev-charger-repair-service.jpg",
-      "scene": "",
-      "property_type": "",
-      "description": ""
+      "filename": "svc-ev-charger-repair-service.webp",
+      "path": "/ev-images/svc-ev-charger-repair-service.webp",
+      "scene": "garage installation",
+      "property_type": "residence",
+      "description": "EV Charger Repair & Service"
     },
     {
-      "filename": "svc-ev-readiness-inspection.jpg",
-      "path": "/ev-images/svc-ev-readiness-inspection.jpg",
-      "scene": "",
-      "property_type": "",
-      "description": ""
+      "filename": "svc-ev-readiness-inspection.webp",
+      "path": "/ev-images/svc-ev-readiness-inspection.webp",
+      "scene": "garage installation",
+      "property_type": "residence",
+      "description": "EV Readiness Inspection"
     },
     {
-      "filename": "svc-ford-f150-lightning-charger-installation.jpg",
-      "path": "/ev-images/svc-ford-f150-lightning-charger-installation.jpg",
-      "scene": "",
-      "property_type": "",
-      "description": ""
+      "filename": "svc-ford-f150-lightning-charger-installation.webp",
+      "path": "/ev-images/svc-ford-f150-lightning-charger-installation.webp",
+      "scene": "garage installation",
+      "property_type": "residence",
+      "description": "Ford F-150 Lightning Charger Installation"
     },
     {
-      "filename": "svc-home-ev-charger-installation.jpg",
-      "path": "/ev-images/svc-home-ev-charger-installation.jpg",
-      "scene": "",
-      "property_type": "",
-      "description": ""
+      "filename": "svc-home-ev-charger-installation.webp",
+      "path": "/ev-images/svc-home-ev-charger-installation.webp",
+      "scene": "garage installation",
+      "property_type": "residence",
+      "description": "Home EV Charger Installation"
     },
     {
-      "filename": "svc-hyundai-kia-ev-charger-installation.jpg",
-      "path": "/ev-images/svc-hyundai-kia-ev-charger-installation.jpg",
-      "scene": "",
-      "property_type": "",
-      "description": ""
+      "filename": "svc-hyundai-kia-ev-charger-installation.webp",
+      "path": "/ev-images/svc-hyundai-kia-ev-charger-installation.webp",
+      "scene": "garage installation",
+      "property_type": "residence",
+      "description": "Hyundai & Kia EV Charger Installation"
     },
     {
-      "filename": "svc-panel-upgrade-for-ev-charger.jpg",
-      "path": "/ev-images/svc-panel-upgrade-for-ev-charger.jpg",
-      "scene": "",
-      "property_type": "",
-      "description": ""
+      "filename": "svc-panel-upgrade-for-ev-charger.webp",
+      "path": "/ev-images/svc-panel-upgrade-for-ev-charger.webp",
+      "scene": "garage installation",
+      "property_type": "residence",
+      "description": "Panel Upgrade for EV Charger"
     },
     {
-      "filename": "svc-rebate-and-utility-program-assistance.jpg",
-      "path": "/ev-images/svc-rebate-and-utility-program-assistance.jpg",
-      "scene": "",
-      "property_type": "",
-      "description": ""
+      "filename": "svc-rebate-and-utility-program-assistance.webp",
+      "path": "/ev-images/svc-rebate-and-utility-program-assistance.webp",
+      "scene": "garage installation",
+      "property_type": "residence",
+      "description": "Rebate & Utility Program Assistance"
     },
     {
-      "filename": "svc-rv-and-high-power-outlet-installation.jpg",
-      "path": "/ev-images/svc-rv-and-high-power-outlet-installation.jpg",
-      "scene": "",
-      "property_type": "",
-      "description": ""
+      "filename": "svc-rv-and-high-power-outlet-installation.webp",
+      "path": "/ev-images/svc-rv-and-high-power-outlet-installation.webp",
+      "scene": "garage installation",
+      "property_type": "residence",
+      "description": "RV & High-Power Outlet Installation"
     },
     {
-      "filename": "svc-tesla-wall-connector-installation.jpg",
-      "path": "/ev-images/svc-tesla-wall-connector-installation.jpg",
-      "scene": "",
-      "property_type": "",
-      "description": ""
+      "filename": "svc-tesla-wall-connector-installation.webp",
+      "path": "/ev-images/svc-tesla-wall-connector-installation.webp",
+      "scene": "garage installation",
+      "property_type": "residence",
+      "description": "Tesla Wall Connector Installation"
     },
     {
-      "filename": "svc-two-ev-household-dual-charger.jpg",
-      "path": "/ev-images/svc-two-ev-household-dual-charger.jpg",
-      "scene": "",
-      "property_type": "",
-      "description": ""
+      "filename": "svc-two-ev-household-dual-charger.webp",
+      "path": "/ev-images/svc-two-ev-household-dual-charger.webp",
+      "scene": "garage installation",
+      "property_type": "residence",
+      "description": "Two-EV Household Dual Charger Installation"
     }
   ]
 }

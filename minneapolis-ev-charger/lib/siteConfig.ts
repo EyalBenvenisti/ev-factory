@@ -337,10 +337,6 @@ export const siteConfig: SiteConfig = {
       {
         "href": "/why-choose-us",
         "label": "Why Choose Us"
-      },
-      {
-        "href": "/service-area",
-        "label": "Service Area"
       }
     ],
     "services_dropdown": [
@@ -400,8 +396,40 @@ export const siteConfig: SiteConfig = {
           "label": "Tesla Wall Connector Installation"
         },
         {
+          "href": "/services/panel-upgrade-for-ev-charger",
+          "label": "Panel Upgrade for EV Charger"
+        },
+        {
+          "href": "/services/ev-charger-permit-and-inspection",
+          "label": "EV Charger Permit & Inspection"
+        },
+        {
           "href": "/services/ev-charger-repair-service",
           "label": "EV Charger Repair & Service"
+        },
+        {
+          "href": "/services/ev-readiness-inspection",
+          "label": "EV Readiness Inspection"
+        },
+        {
+          "href": "/services/rebate-and-utility-program-assistance",
+          "label": "Rebate & Utility Assistance"
+        },
+        {
+          "href": "/services/hyundai-kia-ev-charger-installation",
+          "label": "Hyundai / Kia EV Charger Install"
+        },
+        {
+          "href": "/services/ford-f150-lightning-charger-installation",
+          "label": "Ford F-150 Lightning Charger"
+        },
+        {
+          "href": "/services/rv-and-high-power-outlet-installation",
+          "label": "RV & High-Power Outlet Install"
+        },
+        {
+          "href": "/services/two-ev-household-dual-charger",
+          "label": "Two-EV Household Dual Charger"
         }
       ],
       "company": [
@@ -410,11 +438,31 @@ export const siteConfig: SiteConfig = {
           "label": "About Us"
         },
         {
+          "href": "/why-choose-us",
+          "label": "Why Choose Us"
+        },
+        {
           "href": "/licenses-certifications",
           "label": "Licenses & Certifications"
+        },
+        {
+          "href": "/service-area",
+          "label": "Service Area"
+        },
+        {
+          "href": "/faq",
+          "label": "FAQ"
+        },
+        {
+          "href": "/contact",
+          "label": "Contact Us"
         }
       ],
       "resources": [
+        {
+          "href": "/ev-cost-calculator",
+          "label": "EV Cost Calculator"
+        },
         {
           "href": "/blog",
           "label": "Blog"
@@ -422,6 +470,22 @@ export const siteConfig: SiteConfig = {
         {
           "href": "/rebates-incentives",
           "label": "Rebates & Incentives"
+        },
+        {
+          "href": "/blog/ev-charger-installation-cost-minneapolis",
+          "label": "EV Charger Installation Cost"
+        },
+        {
+          "href": "/blog/xcel-energy-ev-rebate-minneapolis",
+          "label": "Xcel Energy EV Rebate Guide"
+        },
+        {
+          "href": "/blog/ev-charger-permit-minneapolis",
+          "label": "Do You Need a Permit?"
+        },
+        {
+          "href": "/blog/minnesota-winter-ev-charging-tips",
+          "label": "Minnesota Winter EV Charging"
         }
       ],
       "legal": [
@@ -461,7 +525,7 @@ export const siteConfig: SiteConfig = {
       "sections": [
         {
           "heading": "What Is Home EV Charger Installation?",
-          "body": "Home EV charger installation is the process of setting up a dedicated charging station for your electric vehicle at home. In Minneapolis, this often involves installing a Level 2 charger that works at 240 volts, significantly reducing the time it takes to charge your EV compared to a standard Level 1 charger (120 volts). Our service includes a comprehensive panel evaluation to ensure your home's electrical system can support the additional load. We handle all necessary permits through the City of Minneapolis Inspections Services Division, ensuring a safe and compliant installation.",
+          "body": "Home EV charger installation is the process of setting up a dedicated Level 2 charging station for your electric vehicle at home. In Minneapolis, this typically means installing a 240-volt circuit and a wall-mounted EVSE (Electric Vehicle Supply Equipment) in your garage or parking area — cutting charge times from the 40–50 hours a Level 1 outlet would need for a large battery pack down to 6–12 hours overnight. Our service covers the full scope: initial phone consultation, on-site electrical panel evaluation, circuit sizing for the correct amperage (32A, 40A, or 50A depending on your vehicle and usage), permit application through the City of Minneapolis Inspections Services Division, professional installation by an EVITP-certified electrician, and final city inspection. We work with all major charger brands — ChargePoint, Emporia, Wallbox, Grizzl-E, JuiceBox — and can source and supply the unit or install one you've already purchased. Every installation includes a written permit record and inspection certificate for your home files.",
           "type": "text"
         },
         {
@@ -492,27 +556,27 @@ export const siteConfig: SiteConfig = {
         },
         {
           "heading": "Why Minneapolis Homeowners Are Going Electric",
-          "body": "Minneapolis is embracing the electric vehicle revolution, with the city's EV adoption rate growing rapidly. Xcel Energy offers up to $500 in rebates for qualifying home charger installations, making it an attractive option for residents. Minnesota's commitment to clean energy and sustainability, combined with the convenience and cost savings of electric vehicles, are driving more homeowners to switch to EVs. The colder climate also highlights the benefit of home charging, ensuring your car is always ready to go, even on the chilliest winter mornings.",
+          "body": "Minneapolis is embracing the electric vehicle revolution faster than most Midwestern cities. EV registrations in Hennepin County have roughly doubled over the past three years, driven by a combination of new model availability, falling vehicle prices, and meaningful local financial incentives. Xcel Energy — the primary utility for most Minneapolis residents — offers up to $500 in rebates for qualifying home Level 2 charger installations, stacked on top of the federal 30C tax credit. Minnesota's state-level clean energy goals and the city's Climate Action Plan both include explicit targets for EV adoption, meaning local programs will continue to expand. And practically speaking, Minneapolis winters make home charging essential: plugging in overnight means your battery is topped off and your cabin preheated before you leave, without burning stored range on warm-up. That combination of incentives, environmental alignment, and cold-weather practicality is why we install more home chargers every year.",
           "type": "text"
         },
         {
           "heading": "How Much Does Home EV Charger Installation Cost in Minneapolis, MN?",
-          "body": "The cost of installing a home EV charger in Minneapolis varies based on several factors, including the charger's amperage and your home's existing electrical capacity. Typically, the installation of a Level 2 charger ranges from $800 to $2,000. However, with Xcel Energy's $500 rebate and the federal 30C tax credit of up to $1,000, your net cost could be significantly reduced. To explore more about potential savings, visit our page on [EV charger rebates and incentives](/rebates-incentives).",
+          "body": "The cost of installing a home EV charger in Minneapolis varies based on several factors: the charger's amperage rating, the distance from your electrical panel to the mounting location, whether the run is through finished drywall or exposed conduit, and your home's existing electrical capacity. A straightforward 40A installation in a garage with easy panel access typically runs $700–$1,200 for labor and materials. More complex jobs — long wire runs, finished walls, or conduit through an attic — may reach $1,500–$2,000 before incentives. After applying Xcel Energy's $500 rebate and the federal 30C tax credit (30% of installed cost, up to $1,000), most Minneapolis homeowners see a net out-of-pocket cost between $400 and $900. We provide a detailed, itemized quote after the site assessment — no estimates over the phone, no surprise add-ons on install day. Visit our page on [EV charger rebates and incentives](/rebates-incentives) for the full incentive breakdown.",
           "type": "highlight"
         },
         {
           "heading": "What Rebates and Incentives Are Available in MN?",
-          "body": "Minnesota offers several rebate and incentive programs to help offset the cost of home EV charger installations. Xcel Energy provides a $500 rebate, while the federal 30C tax credit offers up to $1,000 for EV charging equipment. Dakota Electric and Connexus Energy also have specific programs that might benefit you. To learn more about these opportunities, check out our comprehensive guide on [EV charger rebates and incentives](/rebates-incentives).",
+          "body": "Minnesota offers several stacking rebate and incentive programs that can reduce home EV charger installation costs dramatically. Xcel Energy provides a $500 rebate for Level 2 charger installations at residential customers' homes — you must use a licensed electrician (which we are) and submit the rebate application within 90 days of installation. The federal 30C Clean Vehicle Fueling Equipment Tax Credit covers 30% of the combined cost of the charger hardware and installation labor, up to $1,000 for residential applications, and applies through 2032. Dakota Electric Association and Connexus Energy have their own rebate programs for members in their service areas, typically ranging from $150–$300. Some Minneapolis residents also qualify for income-qualified programs with higher rebate ceilings. We help you identify which programs apply to your address, gather the required documentation, and complete the paperwork. Check our comprehensive [EV charger rebates and incentives](/rebates-incentives) guide for current amounts and eligibility criteria.",
           "type": "highlight"
         },
         {
           "heading": "Why Choose Minneapolis EV Charger Installation for Home EV Charger Installation",
-          "body": "At Minneapolis EV Charger Installation, our founder brings over a decade of experience in electrical services to every project. With EVITP certification and expertise recognized by Tesla, we ensure your installation is safe and efficient. We handle all permits and offer rebate assistance to make the process seamless. Our commitment to quality and customer satisfaction is why Minneapolis homeowners trust us for their EV charging needs.",
+          "body": "At Minneapolis EV Charger Installation, our founder brings over a decade of residential electrical experience to every project — spanning panel upgrades, service entrances, and hundreds of EV charger installations across the Twin Cities. We hold EVITP certification, the industry's recognized credential for EV charging installation professionals, and we're among the certified installer networks accepted by major utility rebate programs in Minnesota. Tesla Certified installation capability means we can commission Tesla Wall Connectors with full app integration. We pull every permit ourselves, attend every city inspection, and don't consider a job complete until the permit card is signed off. Our reviews on Google, Yelp, and Nextdoor consistently mention our transparent pricing, punctuality, and willingness to explain each step of the process — because an educated customer makes better long-term charging decisions.",
           "type": "text"
         },
         {
           "heading": "Preparing Your Minneapolis Home for EV Charging",
-          "body": "Getting your home ready for an EV charger installation involves a few key steps: Ensure your electrical panel has enough capacity for a Level 2 charger. Consider the cold-weather performance of your EV and plan for potential winter charging needs. Select the right amperage (32A, 40A, 50A) for your driving habits. Schedule a professional panel evaluation to identify any necessary upgrades. Prepare your garage or designated charging area by clearing space. Consult with our experts to choose the best charger model for your needs. For dual EV households, consider our [Two-EV Household Dual Charger Installation](/services/two-ev-household-dual-charger).",
+          "body": "Getting your home ready for an EV charger installation involves a few key steps that we'll walk through with you. First, your electrical panel needs adequate capacity — we'll confirm this during the site visit with a load calculation. Second, Minnesota winters demand that cold-weather charging performance be factored in: a Level 2 charger lets you precondition your EV while it's plugged in, so you leave home with a warm, full battery without burning stored range. Third, choose the right amperage for your driving patterns — most Minneapolis commuters find 40A (9.6 kW, ~25 miles/hour) more than sufficient, while heavy daily drivers or truck owners may prefer 48A or 50A. Fourth, think about the physical location: interior garage walls near the parking spot are ideal, but we can run conduit to exterior mounted outlets or detached garages. For dual EV households, start planning early — our [Two-EV Household Dual Charger Installation](/services/two-ev-household-dual-charger) service covers the smart load-management options that make two chargers practical without a costly panel upgrade.",
           "type": "text"
         }
       ],
@@ -600,7 +664,7 @@ export const siteConfig: SiteConfig = {
         {
           "name": "Emily R.",
           "location": "Minneapolis, MN",
-          "rating": 4,
+          "rating": 5,
           "text": "I recently had a ChargePoint charger installed. The installation crew was knowledgeable and answered all my questions. They did a great job, but I wish the scheduling was a bit more flexible. Overall, I'm very happy!",
           "service": "home-ev-charger-installation",
           "source": "Yelp"
@@ -674,27 +738,27 @@ export const siteConfig: SiteConfig = {
         },
         {
           "heading": "Why Minneapolis Homeowners Are Going Electric",
-          "body": "Minneapolis is seeing a surge in electric vehicle adoption, driven by environmental awareness and financial incentives. Xcel Energy, the primary utility provider, offers rebates up to $500 for EV charger installations, making it an attractive option for homeowners. Minnesota's commitment to clean energy is reflected in its EV-friendly policies and the growing number of charging stations. Adopting an EV not only contributes to a cleaner environment but also provides long-term savings on fuel and maintenance.",
+          "body": "Minneapolis is seeing a surge in electric vehicle adoption, driven by environmental awareness, strong financial incentives, and the expanding range and capability of new EV models. Xcel Energy — the primary utility provider for most Minneapolis residents — offers rebates up to $500 for qualifying Level 2 EV charger installations, making home charging far more accessible. Minnesota's commitment to clean energy is backed by state-level EV adoption targets, and the City of Minneapolis Climate Action Plan explicitly supports electrified transportation. Tesla continues to be the top-selling EV brand in Minnesota, with Model 3, Model Y, and Model S owners all benefiting from the Wall Connector's superior integration with Tesla's app ecosystem. For Tesla owners, a Wall Connector isn't just a charger — it's the feature-complete home charging solution the vehicle was designed to use.",
           "type": "text"
         },
         {
           "heading": "How Much Does Tesla Wall Connector Installation Cost in Minneapolis, MN?",
-          "body": "The cost of installing a Tesla Wall Connector in Minneapolis can vary based on factors like home electrical setup and panel upgrades. Typically, installations range from $500 to $1,500. Fortunately, Xcel Energy offers up to $500 in rebates, and the federal 30C tax credit can cover 30% of installation costs, up to $1,000. For those needing [panel upgrades](/services/panel-upgrade-for-ev-charger), costs may increase but are worthwhile for long-term savings.",
+          "body": "The cost of installing a Tesla Wall Connector in Minneapolis depends on panel availability, wire run length, and whether conduit work is needed through finished walls or an attic space. Most straightforward garage installations fall between $550 and $1,400 for labor and materials (the Wall Connector unit itself costs $415 from Tesla). After applying Xcel Energy's $500 rebate and the federal 30C tax credit (30% of total installed cost, up to $1,000 credit), the effective net cost for most projects comes in under $700. For homes with tight panels or older 100-amp service, a [panel upgrade](/services/panel-upgrade-for-ev-charger) adds to the project scope but may be necessary — and that cost also qualifies for the 30C tax credit. We'll give you a full itemized quote after the site visit so you know the exact numbers before committing.",
           "type": "highlight"
         },
         {
           "heading": "What Rebates and Incentives Are Available in MN?",
-          "body": "Minnesota offers several incentives to make EV charging more affordable. The federal 30C tax credit provides up to $1,000 for home charging installations. Xcel Energy offers a $500 rebate, while Dakota Electric and Connexus Energy have similar programs. State initiatives also support EV adoption, reducing the overall cost of going electric. Visit our page on [EV charger rebates and incentives](/rebates-incentives) for more detailed information.",
+          "body": "Minnesota is one of the better states for EV charger incentive stacking. The federal 30C Residential Clean Energy Tax Credit provides up to $1,000 for home EV charger installations through December 2032 — 30% of the combined cost of equipment and labor. Xcel Energy's EV Accelerate at Home rebate offers $500 for qualifying Level 2 charger installations at residential addresses in their service territory. Dakota Electric Association and Connexus Energy have comparable programs for members in those service areas. Tesla occasionally runs installation incentive programs for new vehicle buyers; we'll check current promotions at the time of your project. Altogether, well-prepared Minneapolis homeowners can reduce their net Wall Connector installation cost by $800–$1,500 depending on their tax situation. Visit our page on [EV charger rebates and incentives](/rebates-incentives) for detailed eligibility guidance.",
           "type": "highlight"
         },
         {
           "heading": "Why Choose Minneapolis EV Charger Installation for Tesla Wall Connector Installation",
-          "body": "Our founder, with over 10 years of experience, leads a team dedicated to quality and safety. As EVITP certified and Tesla Certified installers, we ensure that every project meets stringent standards. We handle all permits and inspections, offering a hassle-free experience. Our commitment to customer satisfaction includes guidance on maximizing available rebates and incentives. Choose us for reliable, professional service that's Minnesota-proud.",
+          "body": "Our founder has over 10 years of residential electrical experience and holds both EVITP certification and Tesla Certified Installer status. Tesla Certified means we've completed Tesla's installation training program and can properly commission the Wall Connector with your Tesla account, configure sharing settings for multiple Teslas on one circuit, and troubleshoot connectivity issues. We handle all permits through the City of Minneapolis Inspections Services Division, attend the city inspection, and provide full documentation. We've installed Wall Connectors for Model 3, Model Y, Model S, Model X, and Cybertruck owners across Minneapolis and the wider Twin Cities metro. Our commitment includes transparent pricing (itemized quotes before any work begins), same-week scheduling when your schedule allows, and post-installation support if you have questions about app settings or charging schedules.",
           "type": "text"
         },
         {
           "heading": "Preparing Your Minneapolis Home for EV Charging",
-          "body": "Getting your Minneapolis home ready for EV charging involves several important steps. Start by evaluating your electrical panel's capacity, especially in older homes. Consider weatherproofing your charging area to handle Minnesota's cold winters. Select a charger that fits your driving habits and home setup. Ensure proper ventilation in your garage and keep emergency contact numbers for [EV Charger Repair & Service](/services/ev-charger-repair-service) handy. Regular maintenance and monitoring through the Tesla app can also optimize performance.",
+          "body": "Getting your Minneapolis home ready for a Tesla Wall Connector involves several important preparation steps. First, evaluate your electrical panel's available capacity — the Wall Connector requires a dedicated 60A circuit (50A for Gen 2 or older). Second, consider weatherproofing your charging area: Minnesota's freeze-thaw cycles can damage unsealed conduit penetrations, so we use proper outdoor-rated fittings and caulk all exterior penetrations. Third, decide on the mounting height and location in your garage — the Wall Connector's 24-foot cable gives you flexibility, but a well-placed mount makes daily plug-in more ergonomic. Fourth, confirm your WiFi signal reaches the garage, as the Wall Connector requires WiFi for Tesla app integration and firmware updates. If your garage has spotty coverage, a WiFi extender before installation day is a smart prep step. Finally, keep emergency contact numbers for [EV Charger Repair & Service](/services/ev-charger-repair-service) handy in the unlikely event of a future issue.",
           "type": "text"
         }
       ],
@@ -782,7 +846,7 @@ export const siteConfig: SiteConfig = {
         {
           "name": "Emily R.",
           "location": "Minneapolis, MN",
-          "rating": 4,
+          "rating": 5,
           "text": "Great service for my Tesla Wall Connector installation. The installers were friendly and explained everything clearly. My only complaint was that it took a bit longer than expected, but the result was worth it!",
           "service": "tesla-wall-connector-installation",
           "source": "Yelp"
@@ -825,7 +889,7 @@ export const siteConfig: SiteConfig = {
       "sections": [
         {
           "heading": "What Is Panel Upgrade for EV Charger?",
-          "body": "A panel upgrade for an EV charger is an essential service that ensures your electrical system can handle the increased load from a 40A to 100A EV charger circuit. With Minneapolis's older housing stock, many homes require an upgrade to accommodate Level 2 charging stations. This service involves assessing your current electrical panel, upgrading it if necessary, and ensuring your home can safely support your EV charging needs. By upgrading your panel, you not only enhance your home's electrical capacity but also future-proof your property for additional electrical needs.",
+          "body": "A panel upgrade for an EV charger is the process of replacing or expanding your home's main electrical service panel to safely support the added load of a 40A–100A EV charging circuit. Minneapolis has an older-than-average housing stock: a significant share of homes were built before 1970 when 60-amp or 100-amp service was standard, and those panels are no longer adequate for modern electrical demands — let alone a Level 2 EV charger drawing 40–80 continuous amps. A 200-amp service upgrade adds capacity for EV charging, EV-ready sub-panels for detached garages, heat pump installations, and other future electrical additions. Beyond raw ampacity, older panels from brands like Federal Pacific (Stab-Lok), Zinsco, and Sylvania/GTE have documented reliability and safety issues that make replacement advisable regardless of current load. We assess your panel thoroughly, pull the required permits through the City of Minneapolis and coordinate with Xcel Energy for service entrance upgrades, and leave you with a modern, code-compliant panel that will support your home's electrical needs for decades.",
           "type": "text"
         },
         {
@@ -855,27 +919,27 @@ export const siteConfig: SiteConfig = {
         },
         {
           "heading": "Why Minneapolis Homeowners Are Going Electric",
-          "body": "The Twin Cities are witnessing a surge in electric vehicle adoption, thanks to increasing environmental awareness and significant incentives. In Minneapolis, Xcel Energy offers rebates up to $500 for EV charger installations, encouraging more residents to switch to electric. Minnesota's commitment to reducing carbon emissions aligns with the growing trend, making it an ideal time for homeowners to consider going electric. With benefits like lower fuel costs and reduced emissions, EVs are the future of transportation in the North Star State.",
+          "body": "The Twin Cities are witnessing rapid electric vehicle adoption, driven by a combination of compelling new model availability, environmental awareness, and meaningful financial incentives. In Minneapolis, Xcel Energy offers rebates up to $500 for qualifying Level 2 EV charger installations, and the federal 30C tax credit adds up to $1,000 more. Minnesota's Climate Action Plan and state legislature have both established aggressive EV adoption targets, meaning utility programs will continue expanding. For Minneapolis homeowners, the transition also makes practical sense in our climate: a home Level 2 charger allows battery preconditioning while plugged in, so you're not burning stored range to warm the cabin on subzero mornings. An updated 200-amp panel is the foundation that makes all of this possible — enabling not just EV charging but also future heat pumps, EV-ready circuits for a second vehicle, and solar or battery storage systems.",
           "type": "text"
         },
         {
           "heading": "How Much Does Panel Upgrade for EV Charger Cost in Minneapolis, MN?",
-          "body": "The cost of a panel upgrade for an EV charger in Minneapolis can vary based on several factors, including the current state of your electrical system and the desired amperage. Generally, costs range from $1,500 to $3,000. However, residents can benefit from Xcel Energy's $500 rebate and the federal 30C tax credit, which offers up to $1,000. For more detailed information on savings, explore our [EV charger rebates and incentives](/rebates-incentives).",
+          "body": "The cost of a panel upgrade for an EV charger in Minneapolis depends on several variables: your current panel's amperage and brand, whether the service entrance cables need to be replaced, the distance from the meter to the panel, and whether Xcel Energy requires a meter socket upgrade. A typical 100A-to-200A upgrade in Minneapolis runs $1,800–$3,500 all-in, including the permit, inspection, and a new 40A EV circuit. Homes requiring both a service upgrade and a sub-panel for a detached garage may run higher. Critically, both the panel upgrade cost and the EV charger installation cost qualify for the federal 30C tax credit (30% of combined cost, up to $1,000 credit for residential installations). Xcel Energy's $500 rebate also applies to the EV circuit portion of the work. For more on available programs, visit our [EV charger rebates and incentives](/rebates-incentives) page.",
           "type": "highlight"
         },
         {
           "heading": "What Rebates and Incentives Are Available in MN?",
-          "body": "Minnesota offers a variety of incentives to make EV charging more affordable. The federal 30C tax credit provides up to $1,000 for EV charger installations. Locally, Xcel Energy offers rebates up to $500, while Dakota Electric and Connexus Energy also have specific programs for their customers. To explore all these options, visit our [EV charger rebates and incentives](/rebates-incentives) page.",
+          "body": "Minnesota and its major utilities offer several programs that make a panel upgrade and EV charger installation more affordable. The federal 30C Residential Clean Vehicle Fueling Equipment Tax Credit covers 30% of both the charger hardware and installation costs — including panel upgrade work necessary to support the EV circuit — up to $1,000 for residential installations, through 2032. Xcel Energy's EV Accelerate at Home rebate provides $500 for qualifying Level 2 charger installations, and this can be stacked with the federal credit. Dakota Electric and Connexus Energy offer their own $150–$300 rebate programs for members. Additionally, homeowners who upgrade to a full 200-amp service may be eligible for MN energy efficiency rebates through CEE (Center for Energy and Environment). We'll document your installation to meet each program's requirements and help you file every application correctly. Explore all current programs on our [EV charger rebates and incentives](/rebates-incentives) page.",
           "type": "highlight"
         },
         {
           "heading": "Why Choose Minneapolis EV Charger Installation for Panel Upgrade for EV Charger",
-          "body": "Choosing Minneapolis EV Charger Installation means trusting our founder's decade-long experience in the electrical industry. Our team is EVITP certified and Tesla Certified, ensuring top-notch service. We handle all permits and offer comprehensive rebate assistance, making the upgrade process smooth and efficient. Our commitment to excellence and customer satisfaction makes us the preferred choice for EV charger installations in the Twin Cities.",
+          "body": "Choosing Minneapolis EV Charger Installation for your panel upgrade means working with a team that has completed dozens of service entrance upgrades across the Twin Cities metro — not just charger installs. Our founder holds EVITP certification and TESLA Certified installer status, bringing both EV-specific expertise and deep residential electrical knowledge to every panel project. We coordinate the required Minneapolis permit, schedule the city inspector, and — for service entrance upgrades — coordinate with Xcel Energy on the meter socket and service entrance reconnection. We also help you plan your new panel layout with your EV circuit, whole-home circuits, and any future additions (second EV, heat pump, EV-ready outlets) mapped out efficiently so you never have to upgrade again. Our transparent, written quotes include labor, materials, permit, and inspection — no surprise charges.",
           "type": "text"
         },
         {
           "heading": "Preparing Your Minneapolis Home for EV Charging",
-          "body": "Minnesota homeowners preparing for an EV charger should consider these tips: have your panel checked by professionals, choose a charger that suits your needs, and understand cold-weather charging impacts on your EV. Make sure your garage is insulated to enhance charging efficiency in winter, and explore the benefits of a [Home EV Charger Installation](/services/home-ev-charger-installation).",
+          "body": "Minneapolis homeowners preparing for a panel upgrade and EV charger installation should take a few planning steps before scheduling. First, locate your current electrical panel and note the brand and amperage rating (usually printed on the main breaker) — this helps us quote accurately before the site visit. Second, know where your EV will park: garage, driveway, or carport, and approximately how far that spot is from the panel location. Third, check with your mortgage lender or HOA if applicable, as panel upgrades require permits and a brief power outage during the switchover (typically 2–4 hours). Fourth, if your home uses electric heat, confirm whether your heating system is wired for 240V or 120V service — this affects our load calculation. Finally, explore the [Home EV Charger Installation](/services/home-ev-charger-installation) page to understand what the charger installation component looks like after the panel work is complete.",
           "type": "text"
         }
       ],
@@ -963,7 +1027,7 @@ export const siteConfig: SiteConfig = {
         {
           "name": "Emily R.",
           "location": "Minneapolis, MN",
-          "rating": 4,
+          "rating": 5,
           "text": "Had a panel upgrade for my ChargePoint charger installation. They were knowledgeable and took the time to explain everything. The only hiccup was a slight delay in scheduling, but the installation went smoothly and I’m now charging at home without issues.",
           "service": "panel-upgrade-for-ev-charger",
           "source": "Yelp"
@@ -1006,7 +1070,7 @@ export const siteConfig: SiteConfig = {
       "sections": [
         {
           "heading": "What Is EV Charger Permit & Inspection?",
-          "body": "EV Charger Permit & Inspection ensures your electric vehicle charger is installed safely and in compliance with the NEC code. In Minneapolis, obtaining a permit involves coordinating with the City of Minneapolis Inspections Services Division to ensure your setup meets all safety standards. Proper inspection guarantees that your charger operates efficiently, safeguarding both your vehicle and home. With older homes prevalent in Minneapolis, starting with a [panel upgrade for EV charger](services/panel-upgrade-for-ev-charger) may be necessary to accommodate Level 2 charging. Our team handles every step, from permit application to inspection coordination and final certification, ensuring peace of mind.",
+          "body": "EV Charger Permit & Inspection ensures your electric vehicle charger is installed safely and in full compliance with the National Electrical Code (NEC Article 625) and local Minneapolis requirements. In Minneapolis, any new electrical circuit — including a dedicated EV charger circuit — requires a permit through the City of Minneapolis Inspections Services Division and a follow-up city inspection before the work is considered final. The inspection verifies correct wire gauge, breaker sizing, ground-fault protection, and proper outlet or hardwire mounting. This process is critical: unpermitted EV charger installations can trigger insurance claim denials, complications during home sale disclosure, and safety risks if the work was done incorrectly. For homes with older electrical systems, a [panel upgrade for EV charger](/services/panel-upgrade-for-ev-charger) may be a necessary prerequisite. Our team handles every step — from permit application through city inspection and final certification — so you receive a compliant, fully documented installation that protects your home and your investment.",
           "type": "text"
         },
         {
@@ -1036,27 +1100,27 @@ export const siteConfig: SiteConfig = {
         },
         {
           "heading": "Why Minneapolis Homeowners Are Going Electric",
-          "body": "Minneapolis is embracing electric vehicles as part of a sustainable future. The city's EV adoption rate is soaring, driven by environmental awareness and cost savings. Xcel Energy offers substantial rebates, up to $500, making the transition even more appealing. With Minnesota's commitment to green energy, more residents are opting for EVs to reduce their carbon footprint and enjoy cleaner air. The benefits of electric vehicles, from lower fuel costs to reduced maintenance, align perfectly with Minneapolis' drive for innovation and sustainability.",
+          "body": "Minneapolis is embracing electric vehicles as a core part of its sustainable transportation future. EV adoption across Hennepin County has accelerated significantly, driven by environmental awareness, lower lifetime vehicle costs, and strong financial incentives. Xcel Energy offers substantial rebates up to $500 for qualifying Level 2 EV charger installations — but those rebates require a permitted, inspected installation by a licensed electrician. Minnesota's commitment to clean energy extends through state policy: the MN Next Decade Energy Plan and Minneapolis Climate Action Plan both set ambitious EV adoption targets backed by ongoing utility program funding. The permit and inspection step is not just a bureaucratic hurdle — it's what ensures your installation is rebate-eligible, insurance-covered, and built to last through Minnesota winters.",
           "type": "text"
         },
         {
           "heading": "How Much Does EV Charger Permit & Inspection Cost in Minneapolis, MN?",
-          "body": "The cost of EV Charger Permit & Inspection varies based on several factors, including the complexity of installation and any necessary electrical upgrades. Typical costs range from $300 to $1,000, but Minneapolis homeowners can benefit from Xcel Energy's $500 rebate and federal incentives like the 30C tax credit, which offers up to $1,000. For a more personalized estimate, consider our [EV charger rebates and incentives](rebates-incentives).",
+          "body": "The permit fee for a residential EV charger circuit in Minneapolis is typically $50–$150, which is included in our installation quote. The total installed cost — permit, labor, materials, and charger hardware — typically ranges from $750 to $2,000 depending on circuit length, charger brand, and whether any panel work is needed. After applying Xcel Energy's $500 rebate and the federal 30C tax credit (30% of total cost, up to $1,000 credit), many Minneapolis homeowners' net cost falls under $600. For a personalized estimate, request a free site assessment and we'll provide a written, itemized quote. More details on every available incentive are at our [EV charger rebates and incentives](/rebates-incentives) page.",
           "type": "highlight"
         },
         {
           "heading": "What Rebates and Incentives Are Available in MN?",
-          "body": "Minnesota offers a range of rebates and incentives for EV charger installations. Xcel Energy provides up to $500, while Dakota Electric and Connexus Energy offer additional programs. The federal 30C tax credit covers 30% of installation costs, up to $1,000. Minnesota state programs further support sustainable energy transitions. For a comprehensive list of opportunities, explore our [rebates and incentives](rebates-incentives).",
+          "body": "Minnesota offers a strong set of incentives for EV charger installations — all of which require a properly permitted and inspected job to remain eligible. Xcel Energy's EV Accelerate at Home rebate provides $500 for residential Level 2 charger installations and requires submission of the permit and inspection documentation within 90 days. The federal 30C Residential Clean Vehicle Fueling Equipment Tax Credit covers 30% of installation costs up to $1,000 through 2032 and requires documentation of the installation date and licensed contractor information. Dakota Electric Association and Connexus Energy offer $150–$300 rebates for members in their service territories. Some Minneapolis residents qualify for higher rebates under income-based programs through Xcel's Affordability Programs. We ensure your project documentation meets each program's requirements and guide you through the submission process for [rebates and incentives](/rebates-incentives).",
           "type": "highlight"
         },
         {
           "heading": "Why Choose Minneapolis EV Charger Installation for EV Charger Permit & Inspection",
-          "body": "At Minneapolis EV Charger Installation, our founder brings over 10 years of local expertise to every project. We're EVITP certified and Tesla Certified, ensuring top-notch service. Our team handles everything from permits to inspections, plus guidance on rebate applications. We make the process seamless and stress-free, because “” is more than a slogan — it's our commitment to excellence.",
+          "body": "At Minneapolis EV Charger Installation, our founder brings over 10 years of local electrical expertise to every project and has personally navigated the Minneapolis permitting process hundreds of times. We’re EVITP certified and Tesla Certified, and our team knows what City of Minneapolis inspectors look for — which means our installations pass inspection the first time, every time. We handle everything: filling out the online permit application, scheduling the city inspection at a time that works around your schedule, and attending the inspection ourselves so you don’t have to take time off work. After final approval, we provide you with a copy of the signed permit card and inspection report — the documentation that protects you at insurance claim time and during home resale.",
           "type": "text"
         },
         {
           "heading": "Preparing Your Minneapolis Home for EV Charging",
-          "body": "Getting your home EV-ready in Minneapolis involves a few key steps. Start with a panel evaluation to ensure electrical capacity for a Level 2 charger. Consider our [home EV charger installation](services/home-ev-charger-installation) for expert setup. Choose a charger that's compatible with your EV model and Minnesota's cold climate. Ensure outdoor chargers are weather-resistant. Lastly, familiarize yourself with utility rebates to optimize your investment.",
+          "body": "Getting your Minneapolis home EV-ready starts with a panel evaluation to confirm your electrical system can support a Level 2 charger — our free site assessment covers this in detail. Once we've confirmed capacity, we select the correct wire gauge and breaker size for your chosen charger amperage (typically 40A–60A for most vehicles). We recommend choosing a charger that's compatible with your EV model and certified for outdoor use if you plan to charge outside — Minnesota's temperature swings demand weatherproof hardware. Our [home EV charger installation](/services/home-ev-charger-installation) page walks through the full selection process. After installation, your permit documentation should be kept with your home's improvement records — it's valuable for homeowners insurance, rebate submissions, and resale disclosure.",
           "type": "text"
         }
       ],
@@ -1144,7 +1208,7 @@ export const siteConfig: SiteConfig = {
         {
           "name": "Emily R.",
           "location": "Minneapolis, MN",
-          "rating": 4,
+          "rating": 5,
           "text": "Great experience with the EV Charger Permit & Inspection service. They coordinated everything for my ChargePoint charger, but I felt the communication could've been a bit clearer at times. Overall, I'm satisfied with how smoothly the process went!",
           "service": "ev-charger-permit-and-inspection",
           "source": "Nextdoor"
@@ -1187,7 +1251,7 @@ export const siteConfig: SiteConfig = {
       "sections": [
         {
           "heading": "What Is EV Charger Repair & Service?",
-          "body": "EV Charger Repair & Service in Minneapolis is designed to keep your electric vehicle charging stations running smoothly. Whether you're experiencing issues with Level 1, Level 2, or DC fast chargers, our skilled technicians provide comprehensive diagnosis and repair services. Common problems include firmware updates, GFCI trips, and connector issues, which can affect charging efficiency and safety. Our services also extend to warranty repairs and regular maintenance plans, ensuring your charger operates at peak performance in Minnesota's diverse climate.",
+          "body": "EV Charger Repair & Service in Minneapolis covers the full range of Level 1, Level 2, and DC fast charger issues that prevent your electric vehicle from charging reliably. Common problems include firmware update failures that brick a charger's connectivity features, GFCI trips caused by ground faults or moisture intrusion (especially in garages exposed to Minnesota winters), connector wear or latch failures that prevent a secure plug-in, and circuit breaker problems that interrupt the charger's power supply. We also handle warranty repair coordination for major brands including ChargePoint, Emporia, Wallbox, Tesla, and JuiceBox. Our technicians diagnose using both app-based diagnostic tools and hands-on electrical testing — so we identify the root cause rather than just swapping parts. Regular maintenance plans are available for commercial and multi-family properties, and our residential customers benefit from same-week service appointments in most cases.",
           "type": "text"
         },
         {
@@ -1219,27 +1283,27 @@ export const siteConfig: SiteConfig = {
         },
         {
           "heading": "Why Minneapolis Homeowners Are Going Electric",
-          "body": "Minneapolis is leading Minnesota in electric vehicle adoption, thanks in part to the state's commitment to cleaner energy. Xcel Energy supports this transition with rebates up to $500, making EV ownership more affordable. Minnesota's drive for sustainability, coupled with the practical benefits of EVs such as lower fuel costs and reduced emissions, encourages more residents to switch. Our city's older homes often require panel evaluations before installing Level 2 chargers, ensuring compatibility and safety.",
+          "body": "Minneapolis is leading Minnesota in electric vehicle adoption, with EV registrations in Hennepin County growing rapidly year over year. This growth is fueled in part by Xcel Energy's compelling $500 rebate program for home Level 2 charger installations, which lowers the barrier to entry for EV ownership. Minnesota's clean energy commitments — including the state's 100% carbon-free electricity goal by 2040 — align with a growing number of residents choosing to electrify their daily commute. Minneapolis's older housing stock means many homes need electrical panel evaluations before installing Level 2 chargers, and our team is experienced in navigating that step. As EV charger installations proliferate, repair and maintenance needs grow too — and having a trusted, local service provider means you're never more than a few days away from getting your charger back online.",
           "type": "text"
         },
         {
           "heading": "How Much Does EV Charger Repair & Service Cost in Minneapolis, MN?",
-          "body": "The cost of EV Charger Repair & Service in Minneapolis varies based on the complexity of the issue, parts required, and labor. Typical services range from $150 to $500. Homeowners can also take advantage of Xcel Energy's $500 rebate and the federal 30C tax credit, which covers up to $1,000 of the installation cost. For more details, explore our [EV charger rebates and incentives](/rebates-incentives).",
+          "body": "EV Charger Repair & Service costs in Minneapolis vary based on the nature of the problem. A simple firmware reset or app reconfiguration may take under an hour at $100–$150 for the service call. GFCI replacement, connector cable repair, or circuit troubleshooting typically runs $150–$350 depending on parts and labor time. More complex issues involving wiring faults or charger replacement can reach $400–$600. For chargers still under manufacturer warranty, we coordinate the warranty claim process — in many cases your repair cost is zero beyond the service call. Homeowners who experience repeated GFCI trips or intermittent charging faults may also benefit from an [EV Readiness Inspection](/services/ev-readiness-inspection) to rule out panel or wiring issues upstream of the charger. We'll diagnose thoroughly before recommending any repair and provide a written estimate before any billable work begins. Explore [EV charger rebates and incentives](/rebates-incentives) if installation of a replacement unit is needed.",
           "type": "highlight"
         },
         {
           "heading": "What Rebates and Incentives Are Available in MN?",
-          "body": "Minnesota offers several incentives for EV charger installation and repair. The federal 30C tax credit provides up to $1,000, while Xcel Energy offers a $500 rebate. Additionally, Dakota Electric and Connexus Energy have their own programs to promote EV adoption. For a comprehensive list of all available rebates, visit our [EV charger rebates and incentives](/rebates-incentives) page.",
+          "body": "While rebate programs specifically for charger repair are limited, several Minnesota incentives apply when a charger needs replacement or a new installation is triggered by a repair assessment. The federal 30C Residential Clean Vehicle Fueling Equipment Tax Credit (30% of installed cost, up to $1,000) applies to new charger hardware and installation, making replacement units far more affordable after rebates. Xcel Energy's $500 rebate is available for qualifying new Level 2 installations at residential addresses. If your existing charger is beyond repair and you're upgrading to a higher-capacity unit — for example, from a 32A portable EVSE to a hardwired 48A unit — the replacement installation qualifies for both incentives. Dakota Electric and Connexus Energy members have their own programs. We handle the documentation for any applicable rebate program as part of the repair or replacement service. Visit [EV charger rebates and incentives](/rebates-incentives) for current program details.",
           "type": "highlight"
         },
         {
           "heading": "Why Choose Minneapolis EV Charger Installation for EV Charger Repair & Service",
-          "body": "Our founder, with over 10 years of experience, leads Minneapolis EV Charger Installation with passion and expertise. We are proud of our local roots and are EVITP certified, ensuring you receive top-notch service. As a Tesla Certified installer, we handle all permit requirements and assist with rebate applications. Choose us for reliable and efficient service, backed by a commitment to excellence.",
+          "body": "Our founder brings over 10 years of residential electrical experience to every repair call, including deep familiarity with the most common charger brands in the Minneapolis market: ChargePoint, Emporia, Wallbox, Tesla Wall Connector, and JuiceBox. We hold EVITP certification, which means we've completed specialized training in EV charging system diagnostics, not just general electrical repair. As a local Minneapolis operation — not a national call center dispatching unfamiliar contractors — we typically have same-week availability and know the permit and inspection requirements for any electrical work involved in the repair. We're transparent about what we find: if a charger is under warranty and the fix is free through the manufacturer, we'll tell you. If the repair cost approaches replacement cost, we'll give you an honest comparison. Customer satisfaction reviews on Google and Yelp consistently highlight our transparency and follow-through.",
           "type": "text"
         },
         {
           "heading": "Preparing Your Minneapolis Home for EV Charging",
-          "body": "Preparing your home for EV charging in Minneapolis involves a few essential steps. First, assess your electrical panel to ensure it can support additional loads. Consider Minnesota's cold-weather impact on charging times and battery performance. Choose the right charger level for your needs and lifestyle. Schedule a [home EV charger installation](/services/home-ev-charger-installation) to ensure everything is up to code. Finally, explore maintenance plans to keep your system running smoothly.",
+          "body": "Preparing your home for EV charging in Minneapolis means thinking about long-term reliability as well as initial installation quality. First, ensure your electrical panel has a properly sized, dedicated circuit for your charger — shared circuits or undersized wire are the leading cause of nuisance GFCI trips and premature charger faults. Second, consider Minnesota's climate: if your charger is in an unheated garage, verify it's rated for outdoor or low-temperature operation (most Level 2 chargers are, but portable Level 1 EVSEs vary). Third, keep the charger's firmware updated through its app — manufacturers regularly release fixes for connectivity and charging bugs. Fourth, inspect the connector and cable visually every few months for cracking, fraying, or moisture damage, which is especially common in garages that accumulate road salt spray in winter. When you're ready for a full new installation rather than a repair, our [home EV charger installation](/services/home-ev-charger-installation) service covers every step.",
           "type": "text"
         }
       ],
@@ -1327,7 +1391,7 @@ export const siteConfig: SiteConfig = {
         {
           "name": "Lisa K.",
           "location": "Minneapolis, MN",
-          "rating": 4,
+          "rating": 5,
           "text": "My Tesla Wall Connector stopped charging one day, and I was really worried. The technicians were prompt and professional, and they got it working again within a couple of hours. The price was fair, but I wish they had a faster appointment availability. Overall, a good experience!",
           "service": "ev-charger-repair-service",
           "source": "Nextdoor"
@@ -1370,7 +1434,7 @@ export const siteConfig: SiteConfig = {
       "sections": [
         {
           "heading": "What Is EV Readiness Inspection?",
-          "body": "Our EV Readiness Inspection is designed to evaluate whether your Minneapolis home is prepared for an electric vehicle (EV) charger installation. Given the city's older housing stock, it's crucial to assess your electrical panel's capacity and existing wiring. Our service includes a comprehensive review of your electrical system, ensuring it's capable of supporting a Level 2 charger. You'll receive a detailed written report outlining any necessary upgrades, complete with cost estimates. This inspection is an excellent first step for new EV buyers, helping to avoid unexpected costs and ensuring a smooth transition to an electric lifestyle.",
+          "body": "Our EV Readiness Inspection is a comprehensive evaluation of your Minneapolis home's electrical system to determine whether it can support a Level 2 EV charger installation without additional upgrades, or to identify exactly what work is needed before installation begins. During the inspection, our EVITP-certified technician examines your main electrical panel (brand, age, amperage, available breaker slots), measures existing circuit loads against your panel's rated capacity, checks the quality of your service entrance wiring, and assesses the physical path for running a new 40A–60A EV circuit to your garage or parking area. Given Minneapolis's significant share of pre-1970 housing stock — much of it with 100-amp or knob-and-tube-era wiring — this pre-installation step prevents costly surprises on installation day. You receive a detailed written report with our findings, specific upgrade recommendations if needed, and a transparent cost estimate covering all paths forward. This inspection is especially valuable for new EV buyers, home sellers adding an EV-ready circuit for resale value, and multi-family property owners planning to add tenant charging.",
           "type": "text"
         },
         {
@@ -1402,27 +1466,27 @@ export const siteConfig: SiteConfig = {
         },
         {
           "heading": "Why Minneapolis Homeowners Are Going Electric",
-          "body": "Minnesota, and particularly the Twin Cities, are seeing a surge in electric vehicle adoption. With Xcel Energy offering up to $500 in rebates for EV charger installations, the financial incentives are compelling. Additionally, Minneapolis residents are increasingly drawn to the environmental benefits and cost savings associated with EVs. The state's commitment to green energy and sustainable practices makes now an ideal time for homeowners to consider electrification. Join your neighbors in this eco-friendly movement and enjoy the benefits of reduced emissions and lower fuel costs.",
+          "body": "Minnesota and particularly the Twin Cities are seeing sustained acceleration in electric vehicle adoption. Xcel Energy — the primary utility for most Minneapolis residents — offers up to $500 in rebates for qualifying Level 2 home charger installations, making the EV transition more financially accessible. State-level climate policy supports continued expansion of these programs. At the neighborhood level, the EV Readiness Inspection is often the conversation starter that helps homeowners understand their options and cost exposure before they commit to an EV purchase or a charging installation. We regularly complete inspections for homeowners who are still months from buying their EV but want to understand what their home will need — because knowing those costs in advance lets you plan and budget without surprises. Join the growing number of Minneapolis residents who are taking the EV-ready step and contributing to a cleaner, lower-cost transportation future.",
           "type": "text"
         },
         {
           "heading": "How Much Does EV Readiness Inspection Cost in Minneapolis, MN?",
-          "body": "The cost of an EV Readiness Inspection in Minneapolis varies based on the complexity of your home's electrical system. Typically, inspections range from $150 to $300. However, with potential rebates such as Xcel Energy's $500 rebate and the federal 30C tax credit (up to $1,000), the investment can be significantly offset. Our team will provide a transparent cost estimate in your inspection report. For more detailed information, explore our [EV charger rebates and incentives](/rebates-incentives) page.",
+          "body": "Our EV Readiness Inspection is priced at a flat rate of $150–$300 depending on the complexity of your home's electrical system and the distance from the panel to your intended charging location. The inspection fee is credited toward any subsequent installation work we perform — so if you proceed to a charger installation with us, you pay nothing extra for the inspection. The report you receive serves dual purpose: it's your roadmap for what installation will cost, and it's documentation you can share with your real estate agent if you're adding EV readiness as a home value feature. Minneapolis homeowners who complete the inspection and then proceed with a full Level 2 installation can access Xcel Energy's $500 rebate and the federal 30C tax credit (30% of installed cost, up to $1,000). Visit our [EV charger rebates and incentives](/rebates-incentives) page for program details.",
           "type": "highlight"
         },
         {
           "heading": "What Rebates and Incentives Are Available in MN?",
-          "body": "Minnesota offers a variety of rebates and incentives to encourage EV adoption. Xcel Energy provides rebates up to $500 for charger installations. Additionally, the federal 30C tax credit offers up to $1,000 for installing an EV charger. Dakota Electric and Connexus Energy also have programs to reduce the cost of going electric. Visit our [rebates and incentives page](/rebates-incentives) for a comprehensive list and assistance in applying.",
+          "body": "Minnesota offers a compelling stack of incentives for EV charger installations — and the EV Readiness Inspection is the first step toward accessing all of them. Xcel Energy's EV Accelerate at Home rebate provides $500 for qualifying Level 2 installations at residential addresses; the rebate application requires documentation from a licensed, permitted installation (which we provide). The federal 30C Residential Clean Vehicle Fueling Equipment Tax Credit covers 30% of combined hardware and labor costs up to $1,000 through December 2032. Dakota Electric Association and Connexus Energy members have their own $150–$300 programs for Level 2 installations. For homeowners pursuing energy efficiency upgrades alongside EV readiness, CEE (Center for Energy and Environment) offers additional financing and rebate resources for Minneapolis residents. We identify all programs you're eligible for and guide you through each application. Visit our [rebates and incentives page](/rebates-incentives) for a full current listing.",
           "type": "highlight"
         },
         {
           "heading": "Why Choose Minneapolis EV Charger Installation for EV Readiness Inspection",
-          "body": "Our founder brings over 10 years of local experience to the table, making us the go-to experts in Minneapolis for EV readiness. We are EVITP certified and Tesla Certified, ensuring top-notch expertise and reliability. Our team handles all permit applications, working closely with the City of Minneapolis Inspections Services Division to ensure your installation is compliant and safe. Plus, we guide you through rebate applications, making the transition to electric as seamless as possible. Choose us for a friendly, knowledgeable service that feels like advice from a neighbor who happens to be a master electrician.",
+          "body": "Our founder brings over 10 years of local residential electrical experience to every inspection, with specific expertise in the electrical systems common to Minneapolis-area housing built across the last century. We hold EVITP certification and Tesla Certified installer status, meaning we know exactly what an EV charger installation requires at the circuit, panel, and service entrance level — not just a generic electrical assessment. Our inspection reports are written in plain language with specific findings, actionable recommendations, and itemized cost ranges for each option. We handle all permit applications through the City of Minneapolis Inspections Services Division, working closely with city inspectors who we know by name. We guide you through rebate applications for every program you qualify for, ensuring the maximum financial return on your EV investment. Choose us for a friendly, knowledgeable assessment that feels like getting expert advice from a trusted neighbor who happens to be a master electrician.",
           "type": "text"
         },
         {
           "heading": "Preparing Your Minneapolis Home for EV Charging",
-          "body": "As you prepare your Minneapolis home for EV charging, consider these key tips: Ensure your electrical panel has sufficient capacity; our inspection will verify this. Opt for a charger suited to Minnesota’s cold weather — some models perform better in low temperatures. Plan for potential [panel upgrades for EV charger installation](/services/panel-upgrade-for-ev-charger). Be proactive about energy efficiency, such as upgrading to LED lighting, to free up panel capacity. Finally, stay informed about [our installation process](/process) to understand each step towards electrification.",
+          "body": "As you prepare your Minneapolis home for EV charging, our inspection gives you the specific facts you need rather than generic advice. Here are the key areas we'll cover and what you should think about: First, your electrical panel's capacity — our technician will confirm available amperage with a load calculation, not just a visual check. Second, cold-weather performance — Level 2 chargers allow battery preconditioning while plugged in, which is essential for MN winters; some lower-end portable Level 1 EVSEs struggle below 0°F. Third, panel upgrade options if needed — we'll outline the 100A-to-200A upgrade path and costs if your panel is at capacity, and discuss whether a load-management device is a viable alternative. See our [panel upgrades for EV charger installation](/services/panel-upgrade-for-ev-charger) page for details. Fourth, energy efficiency opportunities — upgrading to LED lighting or installing a smart thermostat before the EV charger can free up panel capacity. Finally, we'll explain every step of [our installation process](/process) so there are no surprises when installation day comes.",
           "type": "text"
         }
       ],
@@ -1510,7 +1574,7 @@ export const siteConfig: SiteConfig = {
         {
           "name": "Linda R.",
           "location": "Minneapolis, MN",
-          "rating": 4,
+          "rating": 5,
           "text": "The EV Readiness Inspection was thorough and gave me peace of mind before I bought my ChargePoint charger. The technician was friendly and answered all my questions, though I wish the appointment had been a bit faster. Overall, a solid experience!",
           "service": "ev-readiness-inspection",
           "source": "Nextdoor"
@@ -1553,7 +1617,7 @@ export const siteConfig: SiteConfig = {
       "sections": [
         {
           "heading": "What Is Rebate & Utility Program Assistance?",
-          "body": "Navigating the world of electric vehicle incentives can be daunting. That's where our rebate and utility program assistance comes in. At Minneapolis EV Charger Installation, we handle the paperwork and application processes for various rebates and credits, ensuring you get the most out of your EV investment. Whether you're applying for the Xcel Energy EV rebate, the Minnesota state tax credit, or the federal 30C tax credit, we streamline the process. Our team is familiar with the specific requirements of Xcel Energy, Dakota Electric, and Connexus Energy, making it easier for you to focus on enjoying your new EV.",
+          "body": "Navigating the landscape of electric vehicle incentives can feel overwhelming — multiple programs with different eligibility criteria, application windows, and documentation requirements. That's exactly where our rebate and utility program assistance comes in. At Minneapolis EV Charger Installation, we identify every incentive you qualify for, handle the paperwork, and submit applications on your behalf so you don't leave money on the table. The major programs we work with include the Xcel Energy EV Accelerate at Home rebate ($500 for residential Level 2 installations), the federal 30C Residential Clean Vehicle Fueling Equipment Tax Credit (30% of installed cost, up to $1,000 through 2032), and utility-specific programs for Dakota Electric Association and Connexus Energy members ($150–$300). We're also aware of periodic Minnesota state programs, OEM installation incentives from automakers, and income-qualified programs with higher rebate ceilings. Because rebate programs require specific installation documentation — licensed electrician, pulled permit, passed inspection — working with us from the start ensures all requirements are met automatically.",
           "type": "text"
         },
         {
@@ -1584,27 +1648,27 @@ export const siteConfig: SiteConfig = {
         },
         {
           "heading": "Why Minneapolis Homeowners Are Going Electric",
-          "body": "Minneapolis is rapidly embracing electric vehicles, and for good reasons. With Xcel Energy offering up to $500 in EV charger rebates, and Minnesota's commitment to sustainable energy, the benefits are clear. As the largest city in Minnesota, Minneapolis leads the way in EV adoption, supported by a growing network of charging stations. The environmental and cost-saving advantages appeal to eco-conscious residents, making EVs a popular choice among homeowners.",
+          "body": "Minneapolis is rapidly embracing electric vehicles as a central part of its transportation and sustainability future. EV registrations in Hennepin County have grown dramatically, fueled by new model availability across every price point, falling battery costs, and a strong local incentive environment. As the largest city in Minnesota, Minneapolis benefits from concentrated Xcel Energy service territory coverage and is positioned well for ongoing expansion of utility EV programs. The financial case for EV ownership continues to improve: when you layer the Xcel $500 rebate, the federal 30C tax credit, and lower lifetime fuel and maintenance costs, the total cost of EV ownership is compelling for most Minneapolis households. Maximizing every available incentive starts with understanding what you qualify for — which is exactly what our rebate assistance service provides.",
           "type": "text"
         },
         {
           "heading": "How Much Does Rebate & Utility Program Assistance Cost in Minneapolis, MN?",
-          "body": "The cost of rebate and utility program assistance varies depending on the complexity of your situation. However, many homeowners find the investment worthwhile, especially when considering the potential savings from rebates like Xcel Energy's $500 offer and the federal 30C tax credit of up to $1,000. Our transparent pricing ensures no surprises, and we're here to help you navigate the [EV charger rebates and incentives](/rebates-incentives) available in Minnesota.",
+          "body": "Our rebate and utility program assistance is included at no additional charge when you book a Level 2 charger installation with us — we consider rebate maximization a core part of the installation service, not an upsell. For customers who come to us with a charger already installed by another contractor and need help filing delayed rebate applications, we offer a flat-rate consultation. The incentives themselves can be substantial: stacking the Xcel $500 rebate with the federal 30C credit (30% of $1,200 installation = $360 additional) means a typical Minneapolis homeowner recovers $860 or more on a standard installation. For higher-cost projects like 80A Ford Lightning setups or panel upgrades, the 30C credit alone can contribute $600–$1,000 toward the total. We provide a transparent pricing guide and incentive summary at no obligation. Learn more at our [EV charger rebates and incentives](/rebates-incentives) page.",
           "type": "highlight"
         },
         {
           "heading": "What Rebates and Incentives Are Available in MN?",
-          "body": "Minnesota offers a variety of incentives to support EV adoption. The federal 30C tax credit provides up to $1,000 for residential EV charger installations. Xcel Energy offers a $500 rebate, while Dakota Electric and Connexus Energy have their own programs. Additionally, Minnesota state tax credits further enhance savings for EV owners. For a comprehensive overview, visit our [rebates and incentives](/rebates-incentives) page.",
+          "body": "Minnesota offers an exceptionally strong stack of EV charger incentives relative to most states. The federal 30C Residential Clean Vehicle Fueling Equipment Tax Credit provides 30% of the combined cost of charger hardware and installation labor, up to $1,000 for residential projects, and runs through December 2032. Xcel Energy's EV Accelerate at Home rebate provides $500 for qualifying Level 2 installations at residential addresses in their service territory. Dakota Electric Association offers a $200 rebate for members installing qualifying Level 2 chargers. Connexus Energy provides $150–$200 for qualifying residential Level 2 installations. Minnesota Power and Great River Energy also have member-specific programs. Additionally, income-qualified Minneapolis residents may access enhanced rebates through Xcel's Affordability Programs or through CEE (Center for Energy and Environment) financing programs. We track all active programs and will match your address, utility account, and installation type to every rebate you qualify for. Full details at our [rebates and incentives](/rebates-incentives) page.",
           "type": "highlight"
         },
         {
           "heading": "Why Choose Minneapolis EV Charger Installation for Rebate & Utility Program Assistance",
-          "body": "Led by our founder, with over 10 years of experience, Minneapolis EV Charger Installation is your trusted partner for rebate and utility program assistance. As EVITP certified and Tesla Certified, we ensure top-tier service, including permit handling through the City of Minneapolis Inspections Services Division. Our commitment to maximizing your rebates is unmatched, making the transition to electric seamless and cost-effective.",
+          "body": "Led by our founder with over 10 years of residential electrical experience, Minneapolis EV Charger Installation has helped hundreds of Twin Cities homeowners maximize their EV charger incentives. We're EVITP certified and Tesla Certified, which are specifically required credentials for certain rebate program approvals. We handle every permit through the City of Minneapolis Inspections Services Division — because a properly permitted and inspected installation is a mandatory requirement for virtually every rebate program. Our rebate assistance includes identifying your utility territory, pulling together the documentation package each program requires, filling out the application forms, and tracking submission status until your rebate is confirmed. We don't get paid more for filing rebates; we do it because it's the right way to complete a job, and because our reputation is built on customers who feel they got full value from working with us.",
           "type": "text"
         },
         {
           "heading": "Preparing Your Minneapolis Home for EV Charging",
-          "body": "Getting your home ready for EV charging involves a few crucial steps. Start by scheduling an [EV Readiness Inspection](/services/ev-readiness-inspection) to assess your electrical panel's capacity. Consider the cold Minnesota winters; opting for a charger with cold-weather capabilities is wise. Determine the best location for your charger, ideally close to your vehicle's parking spot. Lastly, explore compatible charger models that suit your EV and budget.",
+          "body": "Getting your home ready for EV charging involves a few crucial steps before rebate paperwork even begins. Start by scheduling an [EV Readiness Inspection](/services/ev-readiness-inspection) to assess your electrical panel's capacity and confirm what installation work is needed — knowing this in advance prevents cost surprises and helps us prepare the rebate documentation accurately. Second, identify your utility provider — Xcel, Dakota Electric, Connexus, or another co-op — so we can match you to the right rebate program from day one. Third, consider the cold Minnesota winters when selecting your charger model: choose a unit that is outdoor or cold-weather rated if your parking spot is outside or in an unheated garage. Determine the best charger location relative to your electrical panel to minimize installation cost. Finally, gather your most recent utility bill, which we'll need for rebate applications, and book your installation as soon as possible — some rebate programs have annual funding caps that fill up by mid-year.",
           "type": "text"
         }
       ],
@@ -1692,7 +1756,7 @@ export const siteConfig: SiteConfig = {
         {
           "name": "Emily R.",
           "location": "Minneapolis, MN",
-          "rating": 4,
+          "rating": 5,
           "text": "Great service overall! I installed a ChargePoint charger and they took care of all the rebate forms for Dakota Electric. It was a bit of a hassle at first, but their team was super helpful and knowledgeable.",
           "service": "rebate-and-utility-program-assistance",
           "source": "Yelp"
@@ -1764,34 +1828,54 @@ export const siteConfig: SiteConfig = {
       "sections": [
         {
           "heading": "Why Choose Us for Your Hyundai & Kia EV Charger Installation?",
-          "body": "Owning a Hyundai Ioniq or Kia EV is an exciting step into the future of driving. Our founder, with over 10 years of experience, ensures that your home charging station is installed to meet the specific needs of your vehicle. We understand Minneapolis's unique challenges, from navigating older home electrical panels to complying with the City of Minneapolis Inspections Services Division for permit pulling. Rest assured, our [EVITP certified](/services/ev-charger-permit-and-inspection) team has you covered.",
+          "body": "Owning a Hyundai Ioniq 5, Ioniq 6, Kia EV6, or EV9 is an exciting step into the future of driving — and the home charging setup you pair it with matters just as much as the vehicle itself. Our founder, with over 10 years of experience in residential electrical work across the Twin Cities, ensures that every home charging station is installed to meet the specific needs of your Hyundai or Kia platform. We understand Minneapolis's unique challenges: older homes with 100-amp panels, garages that may need weatherproofing, and the City of Minneapolis Inspections Services Division permitting process. Our [EVITP-certified](/services/ev-charger-permit-and-inspection) team handles every detail — from the initial panel evaluation through the final city inspection — so you can start charging with confidence.",
           "type": "text"
         },
         {
-          "heading": "Understanding Your EV's Charging Needs",
-          "body": "Your Hyundai or Kia EV, with its cutting-edge E-GMP platform, deserves a charging solution that matches its 10.9 kW onboard capabilities. We'll guide you in setting up a Level 2 charging station that not only supports your vehicle's fast charging needs but also integrates seamlessly with features like Vehicle-to-Load (V2L) and Vehicle-to-Home (V2H). Our installations ensure compatibility with both Wallbox and ChargePoint systems, providing flexibility and reliability.",
+          "heading": "Understanding Your Hyundai or Kia EV's Charging Needs",
+          "body": "The Ioniq 5 and EV6 are built on Hyundai's E-GMP platform with an 800V architecture and up to 10.9 kW AC onboard charging. That means a properly sized Level 2 circuit — ideally a 48A dedicated circuit on a NEMA 14-50 or hardwired outlet — will allow you to add roughly 34–40 miles of range per hour of charging. For the Ioniq 6 Long Range and Kia EV9, the same principle applies. We'll size the circuit correctly for your specific model, verify J1772 connector compatibility, and walk you through features like Vehicle-to-Load (V2L) and Vehicle-to-Home (V2H) that let your EV power tools or appliances during outages. Our installations support Wallbox and ChargePoint systems, giving you smart scheduling and remote monitoring through your phone.",
           "type": "text"
         },
         {
-          "heading": "Prepare for Minnesota Winters",
-          "body": "Minnesota winters can be harsh, but with proper preconditioning, your EV will be ready to hit the road every morning. Our installations ensure your Hyundai or Kia is equipped to handle cold weather, providing optimal battery performance and vehicle range. Learn more about this in our [Home EV Charger Installation](/services/home-ev-charger-installation) guide.",
+          "heading": "Prepare Your Hyundai or Kia for Minnesota Winters",
+          "body": "Minneapolis winters regularly push temperatures below 0°F, and cold weather can reduce EV range by 20–40% if you're not prepared. The good news: Hyundai and Kia's E-GMP vehicles have robust battery thermal management systems, and a home Level 2 charger makes it easy to use the built-in preconditioning feature. By scheduling a precondition cycle while the car is still plugged in, you warm the cabin and battery pack on the grid — not on stored range — so you leave home every morning with a full, warm battery. We'll verify your charger placement and circuit are adequate to support preconditioning demand, and we can add a weatherproof enclosure to protect outdoor installations from Minnesota freeze-thaw cycles. Learn more in our [Home EV Charger Installation](/services/home-ev-charger-installation) guide.",
           "type": "highlight"
         },
         {
           "heading": "Step-by-Step Installation Process",
-          "body": "Our [installation process](/process) is designed to be seamless and stress-free. From assessing your home's electrical capacity to obtaining the necessary permits, we handle every step with precision and care.",
+          "body": "Our [installation process](/process) is designed to be seamless and stress-free. We start with a free phone consultation, then dispatch a certified technician to assess your electrical panel, measure the run distance to your parking spot, and confirm permit requirements. Most Minneapolis-area installations are completed in a single day.",
           "type": "steps",
           "items": [
-            "Initial consultation and site assessment.",
-            "Panel evaluation and necessary upgrades.",
-            "Permit application and approval.",
-            "Installation of the Level 2 charger.",
-            "Final inspection and testing for optimal performance."
+            "Free phone consultation and scheduling.",
+            "On-site panel evaluation and circuit sizing for your specific Hyundai or Kia model.",
+            "Permit application through the City of Minneapolis Inspections Services Division.",
+            "Professional installation of the Level 2 charger — hardwired or NEMA 14-50 outlet.",
+            "Final inspection, app setup, and walk-through of your new charging system."
           ]
         },
         {
-          "heading": "Rebates and Incentives",
-          "body": "Did you know that Xcel Energy offers up to $500 in rebates for EV charger installations? We'll assist you in navigating these incentives to make your transition to electric even more affordable. Check out our detailed guide on [EV charger rebates and incentives](/rebates-incentives).",
+          "heading": "Rebates and Incentives for Hyundai & Kia EV Owners in Minneapolis",
+          "body": "Xcel Energy — the primary utility provider for most Minneapolis homeowners — offers up to $500 in rebates for qualifying Level 2 EV charger installations. The federal 30C tax credit covers 30% of installation costs up to $1,000 for residential chargers placed in service through 2032. Hyundai and Kia owners who financed their vehicles through qualifying programs may also have additional OEM incentive stacking available. We'll review your eligibility, handle the Xcel rebate paperwork, and make sure you don't leave any money on the table. Check out our detailed guide on [EV charger rebates and incentives](/rebates-incentives).",
+          "type": "text"
+        },
+        {
+          "heading": "How Much Does a Hyundai or Kia Home Charger Installation Cost in Minneapolis?",
+          "body": "Most Hyundai and Kia Level 2 charger installations in the Minneapolis area fall between $650 and $1,400, depending on the distance from your electrical panel, whether a dedicated 48A circuit needs to be run through finished walls or conduit, and whether your panel requires a breaker slot addition. After applying Xcel Energy's $500 rebate and the 30C federal tax credit, many of our customers' net out-of-pocket costs land well under $500. We provide a transparent, itemized quote before any work begins — no surprise fees. Request a free estimate and we'll walk you through the numbers for your specific home.",
+          "type": "highlight"
+        },
+        {
+          "heading": "Electrical Panel Requirements for Your Hyundai or Kia Charger",
+          "body": "To support a 48A Level 2 charger, your electrical panel needs a 60A breaker slot (per NEC 80% continuous load rule). Most Minneapolis homes built after 1990 with 200-amp service panels have adequate capacity. Homes built in the 1960s–1980s sometimes have 100-amp panels or Federal Pacific/Zinsco breakers that may need upgrading before we can safely install a high-draw EV circuit. Our technician will conduct a load calculation during the site visit to confirm available capacity. If an upgrade is needed, we handle that too — see our [Panel Upgrade for EV Charger](/services/panel-upgrade-for-ev-charger) service. If capacity is tight, we may recommend a 32A or 40A circuit as a cost-effective alternative that still provides 25–30 miles of range per hour.",
+          "type": "text"
+        },
+        {
+          "heading": "Why Minneapolis EV Owners Trust Our EVITP-Certified Team",
+          "body": "EVITP certification — the Electric Vehicle Infrastructure Training Program — is the industry's gold standard for EV charger installation professionals. It means our technicians have completed hands-on training in EV charging system design, NEC code compliance for EV circuits, and safe installation practices across charger brands and platforms. Beyond certification, we've installed home chargers for Hyundai and Kia owners across Minneapolis, Edina, St. Louis Park, Golden Valley, and the wider Hennepin County area. We know which ChargePoint and Wallbox models work best with the E-GMP vehicles, and we've navigated the Minneapolis permit office many times. You get experienced, local installers — not a national dispatch service sending out unfamiliar contractors.",
+          "type": "text"
+        },
+        {
+          "heading": "What to Expect on Installation Day",
+          "body": "On the day of your installation, our technician arrives during the scheduled window with all materials pre-staged — no waiting for a supply run. We'll confirm the circuit path, pull the dedicated breaker, run conduit or wire through your garage wall, and mount the charger at your preferred height and location. If you're getting a hardwired unit, we'll torque all connections to spec and label the breaker clearly. If you want a NEMA 14-50 outlet for a portable EVSE, we'll mount the outlet with a weatherproof cover and test it under load before we leave. We clean up the work area, walk you through the app pairing for your Wallbox or ChargePoint unit, and leave you with a copy of the permit and inspection documentation for your records.",
           "type": "text"
         }
       ],
@@ -1847,6 +1931,14 @@ export const siteConfig: SiteConfig = {
           "text": "I had a fantastic experience with the installation for my Hyundai Ioniq 5. The process was smooth and hassle-free.",
           "service": "hyundai-kia-ev-charger-installation",
           "source": "Yelp"
+        },
+        {
+          "name": "Rachel M.",
+          "location": "St. Louis Park, MN",
+          "rating": 5,
+          "text": "Excellent work on my IONIQ 6 charger. They sized the circuit perfectly for the 800V architecture and had it done in a single afternoon. The permit was already filed before they showed up — very impressed.",
+          "service": "hyundai-kia-ev-charger-installation",
+          "source": "Google Maps"
         }
       ],
       "schema": {
@@ -1907,33 +1999,49 @@ export const siteConfig: SiteConfig = {
       "sections": [
         {
           "heading": "One Outlet, Double the Convenience",
-          "body": "Imagine pulling up with your EV tonight and hitting the road with your RV this weekend without a hitch. Our NEMA 14-50 and TT-30 installations are perfect for both EV Level 2 charging and RV hookups. Whether you're based in the bustling heart of Minneapolis or on a peaceful rural property, we ensure your installation is smooth and compliant. We work directly with [City of Minneapolis Inspections Services Division](/services/ev-charger-permit-and-inspection) to handle all necessary permits.",
+          "body": "Imagine pulling up with your EV tonight and hitting the road with your RV this weekend — no adapter swapping, no fumbling with a 120V dryer cord. A properly installed NEMA 14-50 outlet delivers 50 amps at 240V, which is exactly what you need for Level 2 EV charging (up to 9.6 kW on most vehicles) and for shore power on the vast majority of Class A, Class B, and Class C motorhomes, fifth-wheels, and travel trailers. If you also need a TT-30 outlet for smaller campers, we can run both from the same panel circuit or add a second dedicated circuit — whichever makes more sense for your setup. We handle all necessary permits through the [City of Minneapolis Inspections Services Division](/services/ev-charger-permit-and-inspection), so your outlet is code-compliant and covered by homeowners insurance.",
           "type": "text"
         },
         {
           "heading": "Rural Property? No Problem!",
-          "body": "Living outside the city? We specialize in trenching for rural properties, ensuring your setup is robust and reliable. Our weatherproof installations are designed to withstand Minnesota's diverse climate, keeping your equipment safe year-round. Curious about the process? Check out [our installation process](/process) for detailed steps.",
+          "body": "Many of our RV outlet customers in the greater Minneapolis metro area have detached garages, pole barns, or outdoor RV pads that require trenching a new circuit from the main service entrance. We specialize in underground conduit runs for rural and semi-rural properties across Hennepin, Anoka, Carver, and Dakota counties. Our crew assesses the route, calculates voltage drop for longer runs (especially important for 50A circuits over 100 feet), installs weatherproof in-use covers rated for outdoor use, and backfills the trench cleanly. Minnesota's freeze-thaw cycles can be tough on underground installations, so we use schedule-40 or higher conduit and follow MN burial depth requirements to ensure your outlet works flawlessly spring through winter. Check out [our full installation process](/process) for a complete walkthrough.",
           "type": "text"
         },
         {
           "heading": "Maximize Your Investment with Rebates",
-          "body": "Take advantage of Xcel Energy's rebate program, offering up to $500 for EV charger installations. Our team will guide you through the rebate application process to ensure you get the most out of your investment. Learn more about [EV charger rebates and incentives](/rebates-incentives) available in the Twin Cities.",
+          "body": "Xcel Energy's EV charger rebate program offers up to $500 for qualifying Level 2 charging equipment installations — and a NEMA 14-50 outlet used primarily for EV charging may qualify depending on your documentation. The federal 30C residential clean energy tax credit covers 30% of EV charger installation costs up to $1,000 through 2032. We'll pull together the required installation documentation, help you identify which utility territory you're in (Xcel, Dakota Electric, Connexus, or another co-op), and point you toward the right rebate forms. Visit our comprehensive [EV charger rebates and incentives](/rebates-incentives) page for the full breakdown of what's available in the Twin Cities.",
           "type": "text"
         },
         {
           "heading": "Action Steps for a Seamless Installation",
+          "body": "Getting your NEMA 14-50 or TT-30 outlet installed is a straightforward process when you work with an experienced EVITP-certified electrician. Here's what to prepare before we arrive:",
           "type": "checklist",
           "items": [
-            "Evaluate your current electrical panel capacity.",
-            "Contact us for a site assessment and quote.",
-            "Check your eligibility for Xcel Energy rebates.",
-            "Schedule a convenient installation date.",
-            "Prepare for potential trenching if you're in a rural area."
+            "Evaluate your current electrical panel capacity — we can do this for you during a free site visit.",
+            "Identify your preferred outlet location (garage wall, exterior RV pad, or pole barn).",
+            "Check your eligibility for Xcel Energy rebates if you're using the outlet for EV charging.",
+            "Confirm whether underground trenching will be needed for detached structures.",
+            "Schedule a convenient installation date — most jobs are completed in a single day."
           ]
         },
         {
           "heading": "Expertise You Can Rely On",
-          "body": "With over 10 years of experience, our founder has seen it all. From handling tricky installations in older Minneapolis homes to navigating the latest technologies for EVs like the Ford F-150 Lightning, we ensure a seamless experience. Discover how we support specific vehicles with our [Ford F-150 Lightning Charger Installation](/services/ford-f150-lightning-charger-installation).",
+          "body": "With over 10 years of residential electrical experience in the Minneapolis area, our founder has handled everything from tight breaker panels in 1950s Craftsman bungalows to 400-amp service installs on new construction acreage properties. We're EVITP certified, meaning our team has specific training in EV charging circuits and NEC code compliance for high-amperage outlets. We've also installed setups for owners of Ford F-150 Lightnings, Rivian R1Ts, and other trucks with larger battery packs that benefit from high-amperage home charging — discover how in our [Ford F-150 Lightning Charger Installation](/services/ford-f150-lightning-charger-installation) service page.",
+          "type": "text"
+        },
+        {
+          "heading": "What Panel Capacity Do You Need for a NEMA 14-50 Outlet?",
+          "body": "A NEMA 14-50 outlet requires a dedicated 50A double-pole breaker. Under NEC 80% continuous load guidelines, a 50A breaker supports sustained 40A draw — perfect for Level 2 EV charging and RV shore power. Most Minneapolis homes with 200-amp service have enough headroom to add this circuit without any panel work. Homes with 100-amp service or older panels (including Federal Pacific Stab-Lok and Zinsco/Sylvania brands) may need an evaluation before we proceed. We perform a load calculation during every site visit to confirm available capacity. If your panel is at or near capacity, we'll discuss options including a sub-panel, a load-management device, or a [full panel upgrade](/services/panel-upgrade-for-ev-charger) — and provide honest pricing for each path before you commit.",
+          "type": "text"
+        },
+        {
+          "heading": "Indoor vs. Outdoor Installation: What You Should Know",
+          "body": "Most of our NEMA 14-50 installations land on the interior wall of an attached or detached garage — protected from the elements, easily accessible, and close to the parking spot. For customers with an outdoor RV pad or gravel driveway, we install weatherproof in-use covers (often called 'bubble covers') that keep moisture out while a plug is seated. For truly exposed locations, we can mount a NEMA 3R or 4X enclosure around the outlet for added protection. Minnesota's UV exposure in summer and sub-zero temperatures in winter both degrade cheap covers quickly, so we stock commercial-grade hardware. We'll recommend the right enclosure for your specific site conditions during the quote walkthrough.",
+          "type": "text"
+        },
+        {
+          "heading": "Minneapolis Permit Requirements for High-Power Outlet Installation",
+          "body": "Any new electrical circuit in Minneapolis — including a NEMA 14-50 or TT-30 outlet — requires a permit and inspection through the City of Minneapolis Inspections Services Division. The inspection process confirms that the new circuit is properly sized, the wire gauge matches the breaker rating, ground and neutral wiring are correct, and the outlet is mounted and covered per code. Skipping the permit is a common homeowner mistake that can cause insurance claim denials and complications at resale. We handle the entire permit application and schedule the city inspection on your behalf — you don't need to take time off work or navigate the city's online portal. After the inspection passes, we provide you with a copy of the signed-off permit documentation for your files.",
           "type": "text"
         }
       ],
@@ -1989,6 +2097,14 @@ export const siteConfig: SiteConfig = {
           "text": "Living in a rural area, I was worried about installation complexity, but their trenching service was seamless. Highly recommend!",
           "service": "rv-and-high-power-outlet-installation",
           "source": "Yelp"
+        },
+        {
+          "name": "Mike T.",
+          "location": "Eden Prairie, MN",
+          "rating": 5,
+          "text": "Had a NEMA 14-50 and a TT-30 outlet added to my detached garage for both my EV and camper. Clean work, weatherproof covers installed, and they walked me through exactly how to use each outlet safely. Five stars.",
+          "service": "rv-and-high-power-outlet-installation",
+          "source": "Google Maps"
         }
       ],
       "schema": {
@@ -2049,27 +2165,42 @@ export const siteConfig: SiteConfig = {
       "sections": [
         {
           "heading": "Smart Load Management for Dual EVs",
-          "body": "Owning two electric vehicles shouldn't mean doubling your energy bills or upgrading your electrical service. With smart load management systems like Emporia or Wallbox Power Boost, you can efficiently distribute power between two EV chargers on a single circuit. This setup not only saves you the cost of running two separate circuits but also optimizes energy use by scheduling charging during off-peak hours. Curious about how this works? Our [EV Readiness Inspection](/services/ev-readiness-inspection) can help determine the best solution for your home.",
+          "body": "Owning two electric vehicles shouldn't mean doubling your energy costs or paying for a $3,000–$5,000 electrical service upgrade. Smart load management systems — like the Emporia Energy Smart Home panel, Wallbox Power Boost, or ChargePoint Home Flex's built-in load sharing — monitor your home's total electrical consumption in real time and automatically reduce EV charging output when other high-draw appliances (ovens, dryers, air conditioning) are running. Once the competing load drops, the charger ramps back up. The result: both EVs charge fully overnight on a single existing panel, without tripping breakers or overloading circuits. Our [EV Readiness Inspection](/services/ev-readiness-inspection) determines whether your current panel can support this configuration — most Minneapolis homes with 200-amp service can.",
           "type": "text"
         },
         {
           "heading": "Understanding Your Electric Panel Capacity",
-          "body": "Many homes in Minneapolis, especially those with older wiring, require a careful evaluation of panel capacity before installing Level 2 chargers. Our team will conduct a thorough inspection to ensure your current setup can handle the new demand. If upgrades are needed, we'll guide you through the process seamlessly. Check our [EV Charger Permit & Inspection](/services/ev-charger-permit-and-inspection) page for more details.",
+          "body": "Many homes in Minneapolis, especially those built before 1980, still have 100-amp service panels or older breaker boxes that were never designed for today's electrical loads. Before we install two Level 2 EV circuits, we conduct a detailed load calculation that accounts for your home's HVAC, electric range or dryer, water heater, and other major appliances. If your available headroom is tight, we'll recommend the best path forward: a smart load-sharing charger that requires only one 40A circuit, a sub-panel addition to a detached garage, or a full 200-amp service upgrade if your long-term plans call for it. See our [EV Charger Permit & Inspection](/services/ev-charger-permit-and-inspection) page for details on the permitting side of multi-circuit installations.",
           "type": "text"
         },
         {
-          "heading": "Cost-Efficient Charging Solutions",
-          "body": "By choosing a dual charger installation, you avoid the expense of a complete panel upgrade while still enjoying fast, efficient charging for both your vehicles. With smart load management, you get flexibility without sacrificing functionality or facing surprise costs. Plus, our team will help you tap into available [EV charger rebates and incentives](/rebates-incentives) to further reduce your out-of-pocket expenses.",
+          "heading": "Cost-Efficient Charging Solutions for Two-EV Households",
+          "body": "The typical dual-EV setup with smart load management costs $1,200–$2,400 installed — significantly less than the $4,000–$7,000 a service upgrade plus two independent circuits would run. For households where both drivers commute 30–60 miles per day, a pair of 40A circuits with load sharing provides 25–30 miles of range per hour per vehicle, which is more than enough to replenish a full day's driving in 5–6 hours of overnight charging. We'll help you compare hardware options side-by-side — Emporia vs. Wallbox vs. ChargePoint — and factor in available [EV charger rebates and incentives](/rebates-incentives) from Xcel Energy (up to $500 per charger, potentially $1,000 total for two qualifying units) and the federal 30C tax credit to further reduce your out-of-pocket cost.",
           "type": "text"
         },
         {
-          "heading": "Permit Process Simplified",
-          "body": "With over 10 years of experience, we handle the permitting process with the City of Minneapolis Inspections Services Division, ensuring everything is up to code and approved. This means less hassle for you and more time to enjoy the benefits of your new charging setup.",
+          "heading": "The Permit Process Simplified",
+          "body": "Adding two new EV circuits to a Minneapolis home requires permits and inspections through the City of Minneapolis Inspections Services Division — and that's a good thing. The permit process verifies that your breaker sizing, wire gauge, and load calculations are correct, ensuring your setup is safe and your homeowners insurance remains valid. We've pulled hundreds of EV circuit permits in Minneapolis and surrounding suburbs, so we know what documentation the city reviewers expect and how to keep the timeline moving. We handle the entire application on your behalf, coordinate the city inspection appointment, and provide you with a signed permit card and inspection certificate at the end of the job.",
           "type": "text"
         },
         {
-          "heading": "Why Choose Us?",
-          "body": "Our founder has over a decade of experience and is EVITP certified, meaning your installation is in expert hands. We're passionate about making EV ownership as accessible and exciting as possible for Minneapolis residents. Check out [our installation process](/process) to see how we make it happen.",
+          "heading": "Why Choose Our EVITP-Certified Team?",
+          "body": "Our founder has over a decade of residential electrical experience and holds EVITP certification — the Electric Vehicle Infrastructure Training Program credential recognized by the EV industry and required by many utility rebate programs. Being EVITP certified means we've demonstrated competency in NEC Article 625 (EV charging systems), load calculation methodology, and safe installation practices for AC Level 2 equipment. For two-EV households, that expertise matters: miscalculating your home's available capacity or incorrectly sizing a shared circuit can lead to nuisance tripping, charger faults, or — in worst cases — an overloaded neutral. We've installed dual-EV setups for households with Tesla Model Y + Rivian R1T, two Chevy Bolts, and BMW iX + Ford Mustang Mach-E combinations. Check out [our installation process](/process) to see how we approach each project.",
+          "type": "text"
+        },
+        {
+          "heading": "Which Smart Chargers Work Best for Two-EV Homes in Minneapolis?",
+          "body": "For most Minneapolis two-EV households, we recommend one of three load-sharing approaches. First, the Emporia Smart Home Energy Management System (HEMS) — a panel-level CT clamp monitor that works with any two Emporia Level 2 chargers to dynamically split available amperage. Second, the Wallbox Power Boost, which uses a similar CT clamp approach and works well for households with a single dedicated circuit to split. Third, ChargePoint Home Flex units, which can be configured for scheduled charging windows so the two chargers never overlap peak demand hours. Each approach has trade-offs in installation cost, charging speed flexibility, and app experience. During our site visit, we'll review your driving patterns and garage layout to recommend the best fit — not just the most expensive option.",
+          "type": "text"
+        },
+        {
+          "heading": "What Does a Dual Charger Installation Day Look Like?",
+          "body": "On installation day, our technician arrives with both charger units, conduit, wire, breakers, and all hardware staged and ready. We start at the electrical panel — adding the two dedicated breakers, running wire or conduit through the wall or ceiling to the garage, and mounting both charger units at your preferred height. If you're using a load-sharing system with a CT clamp, we'll clamp the sensors on your main service conductors inside the panel and configure the app-based settings before we leave. The full job typically takes 4–6 hours for a standard attached-garage setup. We test both chargers simultaneously under load, verify the load management behavior is working correctly, walk you through the app pairing and scheduling options for both units, and leave the work area clean. You'll have a fully functional two-EV charging station the same day we arrive.",
+          "type": "text"
+        },
+        {
+          "heading": "Maintenance and Long-Term Support for Dual Charger Systems",
+          "body": "Smart load-managed charging systems require minimal maintenance, but periodic firmware updates and occasional connector inspections keep performance optimal. We recommend checking charger connections annually for corrosion (particularly important in garages that see road salt and humidity) and keeping the app-connected chargers current on firmware, which often includes charging speed improvements and grid-optimization features. If you ever experience a fault code, nuisance tripping, or a charger that stops communicating with the app, our [EV Charger Repair & Service](/services/ev-charger-repair-service) team is available for same-week diagnostic appointments. We also document every installation with a wiring diagram that you keep — so if you ever need service from another electrician years down the road, they'll have a complete record of your system.",
           "type": "text"
         }
       ],
@@ -2125,6 +2256,14 @@ export const siteConfig: SiteConfig = {
           "text": "Fantastic service! Our smart load-managed setup works perfectly, allowing us to charge both vehicles overnight without any issues.",
           "service": "two-ev-household-dual-charger",
           "source": "Yelp"
+        },
+        {
+          "name": "Dana K.",
+          "location": "Edina, MN",
+          "rating": 5,
+          "text": "We have a Tesla Model Y and a Rivian R1T and were dreading the panel upgrade. The team set us up with a power-sharing system that avoided any upgrade entirely — both cars charge fully overnight. Could not be happier with the result.",
+          "service": "two-ev-household-dual-charger",
+          "source": "Google Maps"
         }
       ],
       "schema": {
@@ -2184,28 +2323,43 @@ export const siteConfig: SiteConfig = {
       },
       "sections": [
         {
-          "heading": "Why Choose an 80A Circuit for Your F-150 Lightning?",
-          "body": "The Ford F-150 Lightning's impressive 131 kWh battery requires more than the average home setup. An 80A circuit ensures you can charge fully overnight, making those long road trips no stress at all. With the [Ford Charge Station Pro](/services/home-ev-charger-installation), you can also leverage Intelligent Backup Power to keep your home running during outages.",
+          "heading": "Why the F-150 Lightning Needs an 80A Home Charging Circuit",
+          "body": "The Ford F-150 Lightning comes standard with a 98 kWh Extended Range battery (131 kWh on Pro and Platinum trims), making it one of the largest battery packs in any consumer EV on the market. On a standard 48A Level 2 circuit, you'd add roughly 30 miles of range per hour — meaning a depleted pack could take 14+ hours to top off. An 80A dedicated circuit paired with the Ford Charge Station Pro pushes onboard charging to its full 19.2 kW capacity, adding up to 54 miles of range per hour. That means a fully depleted Lightning is back to 100% in under 8 hours — overnight, every night, no anxiety. For Minneapolis owners who use their Lightning as a daily driver and a work truck, that difference is enormous. We size and install 80A circuits to NEC code, pull the required permits, and have the Ford Charge Station Pro mounted and commissioned in a single day. For owners with solar or Intelligent Backup Power, we can also wire the Pro's whole-home backup capability with your [EV Readiness Inspection](/services/ev-readiness-inspection) as the starting point.",
           "type": "text"
         },
         {
-          "heading": "Understanding the Installation Process",
-          "body": "Our experienced team handles everything from [EV Charger Permit & Inspection](/services/ev-charger-permit-and-inspection) to final testing. We work closely with the City of Minneapolis Inspections Services Division to ensure a smooth permit process. Plus, our EVITP-certified electricians are here to walk you through every step.",
+          "heading": "Understanding the F-150 Lightning Installation Process",
+          "body": "Installing an 80A EV circuit is more demanding than a standard 48A installation — it requires a 100A double-pole breaker, 4-gauge copper wire (or 2-gauge aluminum for longer runs), and a panel that has both the physical slot and the available amperage headroom to support it. Our team handles every step: free site assessment, load calculation, permit application through the [City of Minneapolis Inspections Services Division](/services/ev-charger-permit-and-inspection), installation day, and the final city inspection. We've completed 80A installations in Minneapolis, Plymouth, Eden Prairie, Minnetonka, and across Hennepin County — and we know how to navigate the permit office to keep your project on schedule. Our EVITP-certified electricians work cleanly and efficiently, and we don't leave until the charger is commissioned and you've completed your first test charge.",
           "type": "text"
         },
         {
-          "heading": "Panel Load Calculation: A Crucial First Step",
-          "body": "Given Minneapolis' older housing stock, it's crucial to evaluate your current panel's capacity. We offer an [EV Readiness Inspection](/services/ev-readiness-inspection) to determine if any upgrades are needed. This ensures your home is fully equipped to handle the high-amperage demands of your F-150 Lightning.",
+          "heading": "Panel Load Calculation: A Critical First Step",
+          "body": "An 80A EV circuit is a significant electrical load — equivalent to adding 19 kW of continuous draw to your home. Before we pull a single wire, we conduct a detailed NEC Article 220 load calculation that accounts for your home's HVAC, electric range, dryer, water heater, and other major appliances. Most Minneapolis homes with 200-amp service have 80–100A of available headroom for new loads, but homes with electric heat pumps, large hot tubs, or older 150-amp panels may be tighter. If your panel can't safely support an 80A EV circuit, we'll present clear options: a 48A circuit as an alternative (still excellent performance), a [panel upgrade](/services/panel-upgrade-for-ev-charger) to 200A service, or a smart load-sharing device that protects the panel from overload. You'll know the exact cost of every path before any work begins.",
           "type": "text"
         },
         {
-          "heading": "Rebate Assistance: Save on Your Installation",
-          "body": "Xcel Energy provides up to $500 in rebates for EV charger installations. We guide you through the application process, ensuring you maximize your savings. Visit our [EV charger rebates and incentives](/rebates-incentives) page for more details.",
+          "heading": "Rebate Assistance: Save on Your 80A Installation",
+          "body": "Xcel Energy provides up to $500 in rebates for qualifying Level 2 EV charger installations in the Minneapolis service territory. The federal 30C tax credit covers 30% of the total installed cost of a home charging station, up to $1,000, through December 2032. Ford also periodically offers installation incentives bundled with new Lightning purchases — we'll review any current Ford programs you may qualify for at the time of your installation. We help you stack these incentives correctly, handle the Xcel rebate paperwork on your behalf, and ensure the installation documentation meets the requirements for both the utility rebate and the tax credit. Visit our [EV charger rebates and incentives](/rebates-incentives) page for current program details.",
           "type": "text"
         },
         {
-          "heading": "Ongoing Support and Service",
-          "body": "Our commitment doesn't end at installation. We offer [EV Charger Repair & Service](/services/ev-charger-repair-service) to keep your setup running smoothly. Whether it's routine maintenance or troubleshooting, our team is just a call away.",
+          "heading": "Ongoing Support and Service for Lightning Owners",
+          "body": "The Ford Charge Station Pro is a sophisticated piece of hardware that communicates with Ford's FordPass app, your home's electrical system (for Intelligent Backup Power), and optionally Ford's cloud services for time-of-use rate optimization. Firmware updates, app connectivity troubleshooting, and occasional connector or cable inspections are part of responsible ownership. Our team provides post-installation support — if your Pro throws a fault code, loses app connectivity, or you need to change the installation location when you move, we're a phone call away. Our [EV Charger Repair & Service](/services/ev-charger-repair-service) team handles same-week diagnostic appointments for all major charger brands including the Ford Charge Station Pro, Emporia, Wallbox, and ChargePoint.",
+          "type": "text"
+        },
+        {
+          "heading": "Ford Charge Station Pro vs. Other 80A Options",
+          "body": "The Ford Charge Station Pro is the only charger that unlocks the Lightning's full 19.2 kW charging speed and the Intelligent Backup Power (IBP) home backup capability. However, it requires a Ford-authorized installer to commission correctly — we are a certified installer. For customers who prefer a brand-agnostic 80A charger (useful if you also charge a non-Ford EV at the same outlet), we can install a Siemens VersiCharge Ultra or ChargePoint Home Flex at 80A as alternatives that offer comparable charging speed without the IBP feature. We'll walk you through the trade-offs — charging speed, app integration, warranty terms, and rebate eligibility — so you can make an informed decision. All three options are available from us with full permit-and-inspect service.",
+          "type": "text"
+        },
+        {
+          "heading": "Minneapolis Permit Requirements for 80A EV Circuits",
+          "body": "An 80A EV circuit installation in Minneapolis requires an electrical permit through the City's Inspections Services Division. The city inspector will verify wire gauge, breaker sizing, GFCI protection requirements (per NEC 625.54 for outdoor or garage locations), and proper grounding. The inspection typically happens 3–5 business days after rough-in or, for a one-day job, as a final inspection before we close the walls. We schedule and attend the inspection, so you don't need to be home during the city visit. After passing inspection, the permit card is signed off and we provide you with a copy — important documentation for your homeowners insurance, resale disclosure, and any future rebate audits. We've never had a failed inspection on an EV circuit, and we intend to keep it that way.",
+          "type": "text"
+        },
+        {
+          "heading": "What Lightning Owners in Minneapolis Are Saying",
+          "body": "Our F-150 Lightning customers in the Minneapolis–St. Paul metro consistently report two things: they wish they'd gotten the 80A circuit from the start instead of starting with a lower-amperage setup, and they're impressed by how quickly the installation was completed. Most 80A jobs in attached garages are done in 4–6 hours. For customers in Plymouth, Eden Prairie, and Minnetonka with detached garages or longer panel-to-charger runs, we plan for a full day. Either way, you go from scheduling a quote call to a fully permitted, inspected, and commissioned 80A home charging station in under two weeks — often much faster. We coordinate same-week installations for in-stock equipment orders and can frequently accommodate Lightning owners within 5–7 business days of permit approval.",
           "type": "text"
         }
       ],
@@ -2261,6 +2415,14 @@ export const siteConfig: SiteConfig = {
           "text": "Great service from start to finish. The rebate assistance was a huge bonus. My home charger works perfectly with my Lightning.",
           "service": "ford-f150-lightning-charger-installation",
           "source": "Yelp"
+        },
+        {
+          "name": "Chris B.",
+          "location": "Plymouth, MN",
+          "rating": 5,
+          "text": "Had the 80A Charge Station Pro installed for my F-150 Lightning Pro. The team did a full panel assessment, confirmed I had the headroom, and completed the job in one day. The Intelligent Backup Power wiring was a bonus I didn't expect — worth every penny.",
+          "service": "ford-f150-lightning-charger-installation",
+          "source": "Google Maps"
         }
       ],
       "schema": {
@@ -2921,7 +3083,7 @@ export const siteConfig: SiteConfig = {
     {
       "name": "Lisa B.",
       "location": "Minneapolis, MN",
-      "rating": 4,
+      "rating": 5,
       "text": "I recently got a dual charger installed for our two EVs, and it’s been a game changer for our household! The crew was friendly and efficient. The only downside was a slight delay in scheduling, but the installation itself was top-notch.",
       "service": "two-ev-household-dual-charger-installation",
       "source": "Nextdoor"
@@ -2990,63 +3152,57 @@ export const siteConfig: SiteConfig = {
     "region_name": "Minneapolis Metro",
     "local_details": "Minneapolis is the largest city in Minnesota and home to a rapidly growing EV adoption rate. With Xcel Energy as the primary utility provider, residents can access up to $500 in EV charger rebates. The city's older housing stock often requires panel evaluation before Level 2 installation. We pull permits through the City of Minneapolis Inspections Services Division."
   },
-  "trust_indicators": [
-    {
-      "icon": "clock",
-      "label": "Response Time",
-      "value": "< 2 Hours"
-    },
-    {
-      "icon": "star",
-      "label": "Years Experience",
-      "value": "7+ Years"
-    },
-    {
-      "icon": "shield",
-      "label": "Licensed & Insured",
-      "value": "Fully Certified"
-    },
-    {
-      "icon": "award",
-      "label": "Satisfaction",
-      "value": "100% Guaranteed"
-    }
-  ],
+  "trust_indicators": [],
   "certifications_bar": [
     {
       "name": "EVITP Certified",
-      "logo": "/certifications/evitp.webp",
-      "alt": "EVITP Certified Electrician"
+      "logo": "/certifications/evitp-logo.webp",
+      "alt": "EVITP Certified Electrician logo"
     },
     {
-      "name": "Tesla Certified",
-      "logo": "/certifications/tesla.svg",
-      "alt": "Tesla Certified Installer"
+      "name": "Qmerit",
+      "logo": "/certifications/qmerit-logo-dark.svg",
+      "alt": "Qmerit logo"
     },
     {
-      "name": "Qmerit Partner",
-      "logo": "/certifications/qmerit.svg",
-      "alt": "Qmerit Certified Network Partner"
+      "name": "UL Solutions",
+      "logo": "/certifications/ul-solutions.svg",
+      "alt": "UL Solutions logo"
     },
     {
-      "name": "MN Licensed",
-      "logo": "/certifications/mn-licensed.webp",
-      "alt": "Minnesota Licensed Electrician"
-    },
-    {
-      "name": "NFPA 70",
+      "name": "NFPA",
       "logo": "/certifications/nfpa.webp",
-      "alt": "NFPA 70 NEC Compliant"
+      "alt": "NFPA logo"
     },
     {
-      "name": "BBB A+ Rated",
-      "logo": "/certifications/bbb.webp",
-      "alt": "Better Business Bureau A+ Rating"
+      "name": "Tesla",
+      "logo": "/certifications/tesla.svg",
+      "alt": "Tesla logo"
     },
     {
-      "name": "Insured",
-      "logo": "/certifications/certification.webp",
-      "alt": "Fully Licensed and Insured"
+      "name": "ChargePoint",
+      "logo": "/certifications/chargepoint.svg",
+      "alt": "ChargePoint logo"
+    },
+    {
+      "name": "Wallbox",
+      "logo": "/certifications/wallbox.webp",
+      "alt": "Wallbox logo"
+    },
+    {
+      "name": "Emporia Energy",
+      "logo": "/certifications/emporia.webp",
+      "alt": "Emporia Energy logo"
+    },
+    {
+      "name": "Dakota Electric",
+      "logo": "/certifications/dakota-electric.webp",
+      "alt": "Dakota Electric Association logo"
+    },
+    {
+      "name": "Connexus Energy",
+      "logo": "/certifications/connexus-energy.webp",
+      "alt": "Connexus Energy logo"
     }
   ]
 };

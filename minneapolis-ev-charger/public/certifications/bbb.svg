@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 48" role="img" aria-label="BBB A+ Rated">
+  <rect width="120" height="48" rx="4" fill="#003764"/>
+  <text x="10" y="30" font-family="Arial,sans-serif" font-weight="700" font-size="20" fill="#ffffff">BBB</text>
+  <text x="58" y="20" font-family="Arial,sans-serif" font-weight="700" font-size="13" fill="#F5A623">A+</text>
+  <text x="58" y="33" font-family="Arial,sans-serif" font-size="8" fill="#aac8e0">RATED</text>
+</svg>
